@@ -1,9 +1,9 @@
 Package: argusrm-agent
 Source: argusrm
-Version: 0.1.71-1
+Version: 0.1.72-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 386
+Installed-Size: 382
 Depends: libocrpc1, libocsqlite1, libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.80.0), libjson-glib-1.0-0 (>= 1.5.2), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Breaks: argusrm-agent-cli
@@ -11,11 +11,11 @@ Replaces: argusrm-agent-cli
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-agent_0.1.71-1_amd64.deb
-Size: 118244
-SHA256: cb6614c224cd47ba8888a61640e07014ec88c3725d6cf2ccdf050f5c1435352d
-SHA1: 828b724c555ec48b1e78e8a843a5ac6a44690329
-MD5sum: 011b5002129b814c5fd5797a2d57ecbd
+Filename: pool/main/a/argusrm/argusrm-agent_0.1.72-1_amd64.deb
+Size: 117944
+SHA256: f29994931d02f0c0db5007d0cf7373b2e4ded86dc54da6607459ade404b45fb3
+SHA1: becadaa1e06f26827952b6b17e8c1ee4b55f9d09
+MD5sum: a8d35ab519682423fdb552a974aa5c69
 Description: Argus Remote Manager command-line agent
  This package installs the agent on a managed Linux machine. The command
  is argusrm-agent. It does not use GTK. Registration from the command
@@ -24,19 +24,19 @@ Description: Argus Remote Manager command-line agent
 
 Package: argusrm-controller
 Source: argusrm
-Version: 0.1.71-1
+Version: 0.1.72-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1068
+Installed-Size: 1072
 Depends: libocrpc1, libocsqlite1, libadwaita-1-0 (>= 1.7~alpha), libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.64.0), libgtk-4-1 (>= 4.9.2), libjson-glib-1.0-0 (>= 1.5.2), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9), libwinpr3-3 (>= 3.0.0), libxlsxwriter8 (>= 1.1.8)
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-controller_0.1.71-1_amd64.deb
-Size: 328492
-SHA256: b430ade37732f73a83857ff302c1e465418557d8407982cf358e92edaec2ae2c
-SHA1: 91f627f04d33625236cee63ef319de225061f3b6
-MD5sum: 60e296abf4e9697bfb3237ca0ec56cd1
+Filename: pool/main/a/argusrm/argusrm-controller_0.1.72-1_amd64.deb
+Size: 328356
+SHA256: 4bfedaabea5bdf0169e728e92ca554143f4da9072c976c03d36392ecaa36aeff
+SHA1: 2b15cc91d2752ef419fddfed8fc3b69d0e320184
+MD5sum: 61cfc69be2dc28ad232efcf8dd945d2a
 Description: Argus Remote Manager controller
  This package contains the desktop controller. It enrolls with an Argus
  Remote Manager server and opens the management window. Registration on
@@ -44,7 +44,7 @@ Description: Argus Remote Manager controller
 
 Package: argusrm-server
 Source: argusrm
-Version: 0.1.71-1
+Version: 0.1.72-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 1245
@@ -53,11 +53,11 @@ Recommends: avahi-daemon
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-server_0.1.71-1_amd64.deb
-Size: 345460
-SHA256: 136343c6bd682146b71fa2d195945c8a2c04f12bc9f3b872dbffd04e3b520db3
-SHA1: 864da3f9b08a39ac198144384ec9c1022273b659
-MD5sum: fe343cb17ee05c8c8054d88178ffea2a
+Filename: pool/main/a/argusrm/argusrm-server_0.1.72-1_amd64.deb
+Size: 346026
+SHA256: b6c707607228516490b7e8d122f9eddddc1917321725b784ff13d79fa1438e1c
+SHA1: 0b6a9b26521e1655308787265f67a0403460a470
+MD5sum: 8b63c21c51da23c87429a6c4c9a19355
 Description: Argus Remote Manager server
  Argus Remote Manager enrolls managed machines, provides authenticated
  downloads, and coordinates remote management operations. This package
@@ -387,22 +387,22 @@ Description: LLM inference in C/C++ - libraries
 
 Package: libocbwrap-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 90
-Depends: libocbwrap1 (= 1.4.20-1), libgee-0.8-dev, libglib2.0-dev, libseccomp-dev
+Depends: libocbwrap1 (= 1.4.21-1), libgee-0.8-dev, libglib2.0-dev, libseccomp-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocbwrap-dev_1.4.20-1_amd64.deb
-Size: 16962
-SHA256: 597bc02d3e4ffe101dd315aef2a9a4f98c1bf92f6162c43646d4b31ac0639931
-SHA1: 92418e7a33415f1dee87eef7251105798a2f221c
-MD5sum: 44803ee0581054bf6e54f5aac4759e49
+Filename: pool/main/o/ollmchat/libocbwrap-dev_1.4.21-1_amd64.deb
+Size: 17030
+SHA256: d619fafc653931a4debff1134c803b090a32a8fdc30de3cb475a9412f0a8aa16
+SHA1: bfc3091eb29525bb235b305d2d2b4119f2388b70
+MD5sum: a545cc2fb811aa49f1eff3a3ad5dcedc
 Description: Development files for libocbwrap
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -411,7 +411,7 @@ Description: Development files for libocbwrap
 
 Package: libocbwrap1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 150
@@ -423,11 +423,11 @@ Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocbwrap1_1.4.20-1_amd64.deb
-Size: 52438
-SHA256: 4fc4a1a64b64d6c27bff38e6a1ad97be75d41fa228baa70bfd22d09fe663e85a
-SHA1: a0dcfe220318f4202e7414621636c5c1e58a040e
-MD5sum: b6b11957c1dcc21aacb33e1b9022aa27
+Filename: pool/main/o/ollmchat/libocbwrap1_1.4.21-1_amd64.deb
+Size: 52516
+SHA256: da1ff0ab27ceacca5abb6c6444ce3e11444723e205807c0ea60c1a726ab14a80
+SHA1: d079ff9560314a4cb9f5c1023bd6521d992efc0a
+MD5sum: 0e8339f65e1cfb84269eb3ed0f9d53d3
 Description: Bubblewrap and seccomp helper library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -436,22 +436,22 @@ Description: Bubblewrap and seccomp helper library for OLLMchat
 
 Package: liboccoder-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 423
-Depends: liboccoder1 (= 1.4.20-1), libocsqlite-dev (= 1.4.20-1), libocfiles-dev (= 1.4.20-1), libollmchat-dev (= 1.4.20-1), libocmarkdown-dev (= 1.4.20-1), liboctools-dev (= 1.4.20-1)
+Depends: liboccoder1 (= 1.4.21-1), libocsqlite-dev (= 1.4.21-1), libocfiles-dev (= 1.4.21-1), libollmchat-dev (= 1.4.21-1), libocmarkdown-dev (= 1.4.21-1), liboctools-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/liboccoder-dev_1.4.20-1_amd64.deb
-Size: 35024
-SHA256: 228b7b6e15bf886e0f861e6cedc0ea9b4dcf4d6a8265c23ae3c4c6e9e16270c1
-SHA1: 84748e784dbc79c053f9dbf7dd19360be4a24115
-MD5sum: 0e703bc90dcf9f26b6a6f5fdb1be702b
+Filename: pool/main/o/ollmchat/liboccoder-dev_1.4.21-1_amd64.deb
+Size: 35082
+SHA256: 130a24f93b636a15507825ff080a1b884802e6a9ef6adc94197ed5acc61b4f47
+SHA1: 284d21d4d88d9c9992df6c76e55809d9c8adc72c
+MD5sum: c8a1318fe149cc94469ab2dbfbc5966c
 Description: Development files for liboccoder
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -460,22 +460,22 @@ Description: Development files for liboccoder
 
 Package: liboccoder1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 1098
-Depends: libadwaita-1-0 (>= 1.0.0), libc6 (>= 2.14), libcairo2 (>= 1.2.4), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.12.0), libgtksourceview-5-0 (>= 5.2.0), libjson-glib-1.0-0 (>= 1.5.2), libocsqlite1 (= 1.4.20-1), libocfiles1 (= 1.4.20-1), libollmchat1 (= 1.4.20-1), libocmarkdown1 (= 1.4.20-1), liboctools1 (= 1.4.20-1)
+Depends: libadwaita-1-0 (>= 1.0.0), libc6 (>= 2.14), libcairo2 (>= 1.2.4), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.12.0), libgtksourceview-5-0 (>= 5.2.0), libjson-glib-1.0-0 (>= 1.5.2), libocsqlite1 (= 1.4.21-1), libocfiles1 (= 1.4.21-1), libollmchat1 (= 1.4.21-1), libocmarkdown1 (= 1.4.21-1), liboctools1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/liboccoder1_1.4.20-1_amd64.deb
-Size: 343594
-SHA256: 819f0185a7bfa169c55d745b875b1ae67d8c3cf3a37fe859cdfa91c4f6aa46aa
-SHA1: f083619ffb98415a5d4913962d0cdb6a9fc4aec0
-MD5sum: f16c3e3183623ba3fb7a2cd6e4042763
+Filename: pool/main/o/ollmchat/liboccoder1_1.4.21-1_amd64.deb
+Size: 343680
+SHA256: bc7fa32e0c7ea51651b9f2aca4135f8ef00c28d25e00d51525f31e9805c38568
+SHA1: 42ade407f9d6cdac47396fbbe84e63a73b50bb0f
+MD5sum: 70c49dbd7caefbe976f936c7ce96d991
 Description: Code editor and agent UI library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -484,22 +484,22 @@ Description: Code editor and agent UI library for OLLMchat
 
 Package: libocfiles-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 358
-Depends: libocfiles1 (= 1.4.20-1), libocsqlite-dev (= 1.4.20-1), libocrpc-dev (= 1.4.20-1)
+Depends: libocfiles1 (= 1.4.21-1), libocsqlite-dev (= 1.4.21-1), libocrpc-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocfiles-dev_1.4.20-1_amd64.deb
-Size: 28086
-SHA256: 88acf54d44eeb95b652e38cfed5ceac39bea14fc538f66b9c0d7db90a4d76d08
-SHA1: af07fc95f0701005fd4d27a6e0d41c9ebe03d37c
-MD5sum: b7f151be927318d62d4cb1d3befd3cda
+Filename: pool/main/o/ollmchat/libocfiles-dev_1.4.21-1_amd64.deb
+Size: 28164
+SHA256: daa2a23cfbb7fa0d47c222d109d424d1c4a6c329736f6009e5d9a874d76df235
+SHA1: 37cf98d472a4280d39eed28e9d0bcc28246034da
+MD5sum: 3aa9600caffe87a1f7a5cd3ea82716e8
 Description: Development files for libocfiles
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -508,22 +508,22 @@ Description: Development files for libocfiles
 
 Package: libocfiles1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 448
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libsqlite3-0 (>= 3.5.9), libocsqlite1 (= 1.4.20-1), libocrpc1 (= 1.4.20-1)
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libsqlite3-0 (>= 3.5.9), libocsqlite1 (= 1.4.21-1), libocrpc1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocfiles1_1.4.20-1_amd64.deb
-Size: 133086
-SHA256: 9c49897601f7e0f5daa6b5e5c2a0ae8b252ced868909c93342759844fd86f2d6
-SHA1: 6939b5f9c55f84b99fe70c664bae61b0d50e5501
-MD5sum: 8ad1d8a4b92b9db99b01e6a38ae413d2
+Filename: pool/main/o/ollmchat/libocfiles1_1.4.21-1_amd64.deb
+Size: 133360
+SHA256: 48180b0bc032f04c50740531b0d949cf2b95a5673b752bbc477ea67a3e08f135
+SHA1: dbf4601cceb17dfdeaab385bd30e653536463d8e
+MD5sum: 5e6ef2bf940cccb987b92996f4ae5659
 Description: File and project management library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -532,22 +532,22 @@ Description: File and project management library for OLLMchat
 
 Package: libochf-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 28
-Depends: libochf1 (= 1.4.20-1), libocrpc-dev (= 1.4.20-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev
+Depends: libochf1 (= 1.4.21-1), libocrpc-dev (= 1.4.21-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libochf-dev_1.4.20-1_amd64.deb
-Size: 14078
-SHA256: de9f92e61ca9e0cd6a53b744746b698bbb5e9fe37cb7df103df66e62c9abcdb1
-SHA1: e31d20afe2cd445131ee2c1df5c0c77c3a5dfc27
-MD5sum: b1b94da7ddb27b35f7ce675fd9cd2943
+Filename: pool/main/o/ollmchat/libochf-dev_1.4.21-1_amd64.deb
+Size: 14160
+SHA256: 10cb2aaf84a99ac8da9a3d46dc9d7e06bd5e90d5ca39b9fff69696bedc4982aa
+SHA1: 9b2a59570198cbcea7fb850b8b2a6c72866616ff
+MD5sum: 043bb46d652dfcb3999f787e76351e01
 Description: Development files for libochf
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -556,22 +556,22 @@ Description: Development files for libochf
 
 Package: libochf1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 156
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libocrpc1 (= 1.4.20-1)
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libocrpc1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libochf1_1.4.20-1_amd64.deb
-Size: 48494
-SHA256: 9787f109786a9aaebdb2787b810f07546ea00c965cf567baf27d5dcac1d5e6c3
-SHA1: 8549383901fd62b0966644a308985eb59d9bbe93
-MD5sum: 12701564b0f6f21e2748da90fb38ded8
+Filename: pool/main/o/ollmchat/libochf1_1.4.21-1_amd64.deb
+Size: 48554
+SHA256: aebd78c44058d5a3836cc2df3b7daaeb57540a26a55518b55d0b95131a14df13
+SHA1: ddcc0872af017d431566c9c7295a9e706b158004
+MD5sum: 05590b6587dbabafa8f0098b9d100e92
 Description: Hugging Face Hub catalog library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -580,22 +580,22 @@ Description: Hugging Face Hub catalog library for OLLMchat
 
 Package: libocmarkdown-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 236
-Depends: libocmarkdown1 (= 1.4.20-1), libgee-0.8-dev, libglib2.0-dev
+Installed-Size: 245
+Depends: libocmarkdown1 (= 1.4.21-1), libgee-0.8-dev, libglib2.0-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocmarkdown-dev_1.4.20-1_amd64.deb
-Size: 24148
-SHA256: 4ddc33e33a734b837419c53b2d305ebe0ca89091c95df8e78203f28bc0945d31
-SHA1: cc347b54d303e46c524ec8d70a5efb96857927e7
-MD5sum: a14b3cc43313d5adb7f9d8c2653da58c
+Filename: pool/main/o/ollmchat/libocmarkdown-dev_1.4.21-1_amd64.deb
+Size: 24524
+SHA256: b23d777e301650cf2505f506c9f6c29e90878f40ed1b81e333dda8f8f8054c9d
+SHA1: a75caa4b2a6a1b3259a96749ad2ad34ec174ce37
+MD5sum: 81d9816c5ce8b80341a46b210223a76d
 Description: Development files for libocmarkdown
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -604,10 +604,10 @@ Description: Development files for libocmarkdown
 
 Package: libocmarkdown1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 367
+Installed-Size: 376
 Depends: libc6 (>= 2.14), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libxml2-16 (>= 2.14.1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
@@ -615,11 +615,11 @@ Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocmarkdown1_1.4.20-1_amd64.deb
-Size: 117562
-SHA256: 1a46f068646a8231c4b5c93056e99dd201df25f580dbc738655f7737bacab132
-SHA1: 76d288f31f4762cb866b89406aafc2ac3e6d3d48
-MD5sum: 31b04029c2bfabb581ac7da75c2ab816
+Filename: pool/main/o/ollmchat/libocmarkdown1_1.4.21-1_amd64.deb
+Size: 120222
+SHA256: 014216b54367277a7e81d17f13d340510a84308150788d7925c09758e151d413
+SHA1: 30ecf8145b02a2a738c560fcba690b80fb24434e
+MD5sum: aab6fcd504ec654b2272ab2d8dd524a8
 Description: Markdown parsing library
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -628,22 +628,22 @@ Description: Markdown parsing library
 
 Package: libocmarkdowngtk-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 69
-Depends: libocmarkdowngtk1 (= 1.4.20-1), libocmarkdown-dev (= 1.4.20-1), libgtk-4-dev, libgtksourceview-5-dev
+Depends: libocmarkdowngtk1 (= 1.4.21-1), libocmarkdown-dev (= 1.4.21-1), libgtk-4-dev, libgtksourceview-5-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocmarkdowngtk-dev_1.4.20-1_amd64.deb
-Size: 16686
-SHA256: 406151b38436b1b4d747be2168074cf9c47794c4e351b3bd474d764e2f1298a9
-SHA1: 31db58d2baa859f2cb3f3a1a79d7ac72ce60cd8e
-MD5sum: 819e639a5d32a34e48fc889965f0e6ea
+Filename: pool/main/o/ollmchat/libocmarkdowngtk-dev_1.4.21-1_amd64.deb
+Size: 16766
+SHA256: 34b924f4202112d79cfab54a6666ec84b606446db1009d37d0fd0529d8a05abe
+SHA1: f3b83cc825152109b79170b0989dd38050f741db
+MD5sum: ffda7879a827977bcaa5107aad491150
 Description: Development files for libocmarkdowngtk
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -652,22 +652,22 @@ Description: Development files for libocmarkdowngtk
 
 Package: libocmarkdowngtk1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 155
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.0.0), libgtksourceview-5-0 (>= 3.13.90), libpango-1.0-0 (>= 1.14.0), libocmarkdown1 (= 1.4.20-1)
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.0.0), libgtksourceview-5-0 (>= 3.13.90), libpango-1.0-0 (>= 1.14.0), libocmarkdown1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocmarkdowngtk1_1.4.20-1_amd64.deb
-Size: 52942
-SHA256: d7f03474ffc22897973348f63d677b3e16313d67679e1aa4955791b80020b82c
-SHA1: 09809eb2df4d4385ecfa576e42135981f11bf3bc
-MD5sum: 36ce1fc7f55de77d477174bf6d1ee152
+Filename: pool/main/o/ollmchat/libocmarkdowngtk1_1.4.21-1_amd64.deb
+Size: 53014
+SHA256: 61ce155c75bc066420bcdb0c418e483638dae3d2dcb62e77a057f815505702fa
+SHA1: 372fcfc99da1ec92a96cc72578932a595aff4d47
+MD5sum: 4d5a7768c34e5f1c7b84b546c5893c27
 Description: GTK markdown rendering library
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -676,22 +676,22 @@ Description: GTK markdown rendering library
 
 Package: libocmcp-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 28
-Depends: libocmcp1 (= 1.4.20-1), libollmchat-dev (= 1.4.20-1), libocfiles-dev (= 1.4.20-1), libocbwrap-dev (= 1.4.20-1)
+Depends: libocmcp1 (= 1.4.21-1), libollmchat-dev (= 1.4.21-1), libocfiles-dev (= 1.4.21-1), libocbwrap-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocmcp-dev_1.4.20-1_amd64.deb
-Size: 14100
-SHA256: 16c9da884298d48947479fa3016aa84238ae1564e16d8e6029aa20b976ffd635
-SHA1: 58e33e29eafc8d7d55ed787ea767054435910fc3
-MD5sum: 3140cba891d283131af0711995900346
+Filename: pool/main/o/ollmchat/libocmcp-dev_1.4.21-1_amd64.deb
+Size: 14178
+SHA256: 243be31f6b09200e696dc9766b1a7783084053b1e237d3e36fd73009635986ec
+SHA1: e31e3358292f4af518e42cb6e7214e5934f0d3dc
+MD5sum: 2b17735cae27d4fb139319c2d997d4b8
 Description: Development files for libocmcp
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -700,22 +700,22 @@ Description: Development files for libocmcp
 
 Package: libocmcp1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 172
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libollmchat1 (= 1.4.20-1), libocfiles1 (= 1.4.20-1), libocbwrap1 (= 1.4.20-1)
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.44.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libollmchat1 (= 1.4.21-1), libocfiles1 (= 1.4.21-1), libocbwrap1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocmcp1_1.4.20-1_amd64.deb
-Size: 54630
-SHA256: 1dc28721b10f1ea42c947a14c073508985e39345409bffd51954cf6732b691b0
-SHA1: 910b3c2b6c8cf25cd396b122487963e34a818adb
-MD5sum: 1a1fdefec8376ce250be647d31e8dc05
+Filename: pool/main/o/ollmchat/libocmcp1_1.4.21-1_amd64.deb
+Size: 54696
+SHA256: 210a91d1c2207a9079ecf94e26d3b33002d245f7bb2119e5ea33294c28418701
+SHA1: 6c96863bbf52e4ebd6720e9a659d8d1220179d86
+MD5sum: 15830c2dd45a10ab322b461509050354
 Description: MCP integration library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -724,22 +724,22 @@ Description: MCP integration library for OLLMchat
 
 Package: libocrpc-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 172
-Depends: libocrpc1 (= 1.4.20-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev
+Depends: libocrpc1 (= 1.4.21-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocrpc-dev_1.4.20-1_amd64.deb
-Size: 27488
-SHA256: bf4393b12c02cb5ef3a0d066df82a1eafaab0634ebca821ac4f8bed8f9ad1a2c
-SHA1: 98035d5ffa56cacf3dd2cf8ff7687fa1fec91df4
-MD5sum: 790331138e6ae0ff80d28b59e696a4d7
+Filename: pool/main/o/ollmchat/libocrpc-dev_1.4.21-1_amd64.deb
+Size: 27554
+SHA256: 0e1128cb5831e884fd21e00bd47175f17c09d92099ecd51d5ed6e2ed6002bb5d
+SHA1: 2c45c8239d54c60ad2314b2a61326949e803af5a
+MD5sum: 3b4370433f5340cab20c255b58fdfda4
 Description: Development files for libocrpc
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -749,10 +749,10 @@ Description: Development files for libocrpc
 
 Package: libocrpc1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 584
+Installed-Size: 588
 Depends: libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.27), libffi8 (>= 3.4), libgee-0.8-2 (>= 0.14.0), libgirepository-2.0-0 (>= 2.85.1), libglib2.0-0t64 (>= 2.76.0), libgnutls30t64 (>= 3.7.2), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.1.1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
@@ -760,11 +760,11 @@ Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocrpc1_1.4.20-1_amd64.deb
-Size: 190180
-SHA256: 6f7594002ec19a9ed4466abbe17d43eb6b1fef626333f5f65331a9f28e09d22f
-SHA1: 53f3231f7c315a719185b443639723498b73463d
-MD5sum: 0bd463f31fa998caf7defd267af7d530
+Filename: pool/main/o/ollmchat/libocrpc1_1.4.21-1_amd64.deb
+Size: 191404
+SHA256: a73cf3f3743130b720078cb7842f0bf3621754d6a61f719c93b0cefdf6d3486d
+SHA1: 805e05b09a294b3f919572882d6ad177a5af18bd
+MD5sum: d8064d3f7532f529770e3ef533f02bfa
 Description: Binary RPC wire library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -773,22 +773,22 @@ Description: Binary RPC wire library for OLLMchat
 
 Package: libocsqlite-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 69
-Depends: libocsqlite1 (= 1.4.20-1), libglib2.0-dev, libsqlite3-dev
+Depends: libocsqlite1 (= 1.4.21-1), libglib2.0-dev, libsqlite3-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocsqlite-dev_1.4.20-1_amd64.deb
-Size: 17482
-SHA256: c96a9987454fd039b55e332152b51eb26bfe0da4997436e5bd08edd7a3ae6d32
-SHA1: dff018e1ab97e8b60800bc158bdc13943a1c0f0b
-MD5sum: f3db387eba79b8d7cadf3d18c1e07de1
+Filename: pool/main/o/ollmchat/libocsqlite-dev_1.4.21-1_amd64.deb
+Size: 17564
+SHA256: 8d9e833808ebc41bb9f94be7bcaf963fe6027b8c648a572431c4bd0c63140a5e
+SHA1: 3995871def0e043108191635e218ad2264f4b8db
+MD5sum: 425fb1775ddca30453c822abd2713af3
 Description: Development files for libocsqlite
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -797,7 +797,7 @@ Description: Development files for libocsqlite
 
 Package: libocsqlite1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 96
@@ -808,11 +808,11 @@ Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocsqlite1_1.4.20-1_amd64.deb
-Size: 36954
-SHA256: 7f9f43708f25fade9200767393c5b36ab79a4dbe1dcb5af5cbe3d3538fa22930
-SHA1: 064c3e5163075ba1765fdf5ebf7ba7ba0b1ad0f3
-MD5sum: d15e0e64223e5c04c01037ddd019d60e
+Filename: pool/main/o/ollmchat/libocsqlite1_1.4.21-1_amd64.deb
+Size: 37022
+SHA256: 4b6a7fcfe87d19ffbe66bfa8f018c82ab7a4e3a049b288fe0a42606ec164f5d2
+SHA1: 32114cb79874e0358e1130df408efdb8dbb62244
+MD5sum: 0d7b8911ee21bb5f9973f8dd57169010
 Description: SQLite helper library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -821,22 +821,22 @@ Description: SQLite helper library for OLLMchat
 
 Package: liboctools-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 196
-Depends: liboctools1 (= 1.4.20-1), libollmchat-dev (= 1.4.20-1), libocfiles-dev (= 1.4.20-1), libocmarkdown-dev (= 1.4.20-1), libollamaweb-dev (= 1.4.20-1), libocrpc-dev (= 1.4.20-1), libochf-dev (= 1.4.20-1), libocwebkit-dev (= 1.4.20-1), libocbwrap-dev (= 1.4.20-1)
+Depends: liboctools1 (= 1.4.21-1), libollmchat-dev (= 1.4.21-1), libocfiles-dev (= 1.4.21-1), libocmarkdown-dev (= 1.4.21-1), libollamaweb-dev (= 1.4.21-1), libocrpc-dev (= 1.4.21-1), libochf-dev (= 1.4.21-1), libocwebkit-dev (= 1.4.21-1), libocbwrap-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/liboctools-dev_1.4.20-1_amd64.deb
-Size: 22074
-SHA256: 236c64c1d5ec751470edcc691355edcf4e8b72309413344ab4c3908ba77e9adc
-SHA1: 15d3188b5c035591d4eacd9e387ec127648bb9eb
-MD5sum: 39e46fb624eeb15213961cd5c62ad77a
+Filename: pool/main/o/ollmchat/liboctools-dev_1.4.21-1_amd64.deb
+Size: 22146
+SHA256: 787065c42cf060075bca54ced3aee9ef48631a5d7d3a264a90dd7be9ed8264cc
+SHA1: d0365995c222fa2edc557ba0ba40e4d3ff585e19
+MD5sum: 1ea680680dda078ed31f6dc518c4afa4
 Description: Development files for liboctools
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -845,22 +845,22 @@ Description: Development files for liboctools
 
 Package: liboctools1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 544
-Depends: libc6 (>= 2.14), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libollmchat1 (= 1.4.20-1), libocfiles1 (= 1.4.20-1), libocmarkdown1 (= 1.4.20-1), libollamaweb1 (= 1.4.20-1), libocrpc1 (= 1.4.20-1), libochf1 (= 1.4.20-1), libocwebkit1 (= 1.4.20-1), libocbwrap1 (= 1.4.20-1)
+Depends: libc6 (>= 2.14), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libollmchat1 (= 1.4.21-1), libocfiles1 (= 1.4.21-1), libocmarkdown1 (= 1.4.21-1), libollamaweb1 (= 1.4.21-1), libocrpc1 (= 1.4.21-1), libochf1 (= 1.4.21-1), libocwebkit1 (= 1.4.21-1), libocbwrap1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/liboctools1_1.4.20-1_amd64.deb
-Size: 166674
-SHA256: d77f43fa292b137082f263a919b9ecf5a8bbea400c33c81813a9584459b3accb
-SHA1: 2c610eeef58f126d0b77622a7269e9cc7bc77d67
-MD5sum: e363c084dffde430ed1c3dab99abc14e
+Filename: pool/main/o/ollmchat/liboctools1_1.4.21-1_amd64.deb
+Size: 166732
+SHA256: 537d8404f174238f01247d3f6a1f3a280fdcc48f5e62a52e479b15fde0e59492
+SHA1: 0513a6a6530118c1a0ba68c35d403a1fd5d7874f
+MD5sum: ca4bd69cc534ef42f878985d3e606e8d
 Description: LLM tool implementations for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -869,22 +869,22 @@ Description: LLM tool implementations for OLLMchat
 
 Package: libocvector2-1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 5552
-Depends: libblas3 | libblas.so.3, libc6 (>= 2.43), libgcc-s1 (>= 3.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgomp1 (>= 6), libjson-glib-1.0-0 (>= 1.5.2), liblapack3 | liblapack.so.3, libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), libocsqlite1 (= 1.4.20-1), libollmchat1 (= 1.4.20-1)
+Depends: libblas3 | libblas.so.3, libc6 (>= 2.43), libgcc-s1 (>= 3.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgomp1 (>= 6), libjson-glib-1.0-0 (>= 1.5.2), liblapack3 | liblapack.so.3, libsqlite3-0 (>= 3.5.9), libstdc++6 (>= 14), libocsqlite1 (= 1.4.21-1), libollmchat1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocvector2-1_1.4.20-1_amd64.deb
-Size: 1305552
-SHA256: 4becb46414f7663b0c88304a603a8fe727d0bf11f7e63a5e90d748dcd6fd5ece
-SHA1: 8830b71117950f27bc83d4dab9f5cf0af9db56ad
-MD5sum: c8ae4965a2816680fbfa61ae97f41298
+Filename: pool/main/o/ollmchat/libocvector2-1_1.4.21-1_amd64.deb
+Size: 1305684
+SHA256: 4965b03182d788101ba748e43e3876b43da77dcf57eef9471b62b00c1c9e7eb5
+SHA1: 247921d7257b55607947390cab72c7c8af164bff
+MD5sum: 74ed03b441115916e42a540f6b1f7486
 Description: Vector search library for the OLLMchat file daemon
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -893,22 +893,22 @@ Description: Vector search library for the OLLMchat file daemon
 
 Package: libocvector2-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 29
-Depends: libocvector2-1 (= 1.4.20-1), libocsqlite-dev (= 1.4.20-1), libollmchat-dev (= 1.4.20-1)
+Depends: libocvector2-1 (= 1.4.21-1), libocsqlite-dev (= 1.4.21-1), libollmchat-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocvector2-dev_1.4.20-1_amd64.deb
-Size: 14698
-SHA256: 077dea71d1845e517488206887933e912cd88092d5036ed5163eb34fb60e4666
-SHA1: e9e9d3beb4bc194bbd8e3f03fb1116bf9f043f68
-MD5sum: beb106f2de81d902eddc0a58324f3b48
+Filename: pool/main/o/ollmchat/libocvector2-dev_1.4.21-1_amd64.deb
+Size: 14774
+SHA256: e13b8ce53034b3afd9f06d459ef7a47ac3b9652e07310f566c1de3a4adbc5430
+SHA1: 5c8cf36eb7d7c5498eeeeaa2618ce70062c4475c
+MD5sum: 5fcb5d5a4798fdf70f12cb37aec543ab
 Description: Development files for libocvector2
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -917,22 +917,22 @@ Description: Development files for libocvector2
 
 Package: libocwebkit-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 31
-Depends: libocwebkit1 (= 1.4.20-1), libollmchat-dev (= 1.4.20-1), libgtk-4-dev, libwebkitgtk-6.0-dev, libwebkitgtk-6.0-webdriver-dev, libatspi2.0-dev
+Depends: libocwebkit1 (= 1.4.21-1), libollmchat-dev (= 1.4.21-1), libgtk-4-dev, libwebkitgtk-6.0-dev, libwebkitgtk-6.0-webdriver-dev, libatspi2.0-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libocwebkit-dev_1.4.20-1_amd64.deb
-Size: 14778
-SHA256: 59e25e5dbd98b76da39961aeb665e9fc1fa444fc04e293241f1bde11aebf73c0
-SHA1: 25c1ab524c68823abc0ce9a7fa30b4334aa86269
-MD5sum: 1bb279114eb36713b5579e05ffcc4231
+Filename: pool/main/o/ollmchat/libocwebkit-dev_1.4.21-1_amd64.deb
+Size: 14860
+SHA256: aa111ade7eb32f0f5495fff8e245e32b2a546d47a4115dbb14b0a9994ceead31
+SHA1: 3c4e0c1a0453fd53677e1ff0cdb6ab326682d236
+MD5sum: 556ef07717f0bd594355ae7b056b3f8e
 Description: Development files for libocwebkit
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -941,22 +941,22 @@ Description: Development files for libocwebkit
 
 Package: libocwebkit1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 284
-Depends: libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.7.2), libjavascriptcoregtk-6.0-1, libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libwebkitgtk-6.0-webdriver4 (>= 2.52.6-0ubuntu0.26.04.2+webdriver7), libollmchat1 (= 1.4.20-1)
+Depends: libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.7.2), libjavascriptcoregtk-6.0-1, libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libwebkitgtk-6.0-webdriver4 (>= 2.52.6-0ubuntu0.26.04.2+webdriver7), libollmchat1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libocwebkit1_1.4.20-1_amd64.deb
-Size: 90186
-SHA256: b2a9efb307d7b90d06a921ae728df76e7eb2d2908c74c6a69902b1600c182b63
-SHA1: c8ba82aad2cb506f4cbba8da39bc83694c8a115d
-MD5sum: 7cdc1ef7b2e856222141243bb1ab4393
+Filename: pool/main/o/ollmchat/libocwebkit1_1.4.21-1_amd64.deb
+Size: 90254
+SHA256: fa875c854f342780d8c79dc178f01b1a38fb54243aa6b4b981eb267b636bce51
+SHA1: 53bf54d581734c1ece3a09d8c336d83b8d7b2d4d
+MD5sum: f2a35fa0be37c03b54558aaabec77da8
 Description: WebKitGTK browser-tool library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -965,22 +965,22 @@ Description: WebKitGTK browser-tool library for OLLMchat
 
 Package: libollamaweb-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 26
-Depends: libollamaweb1 (= 1.4.20-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev, libxml2-dev
+Depends: libollamaweb1 (= 1.4.21-1), libgee-0.8-dev, libglib2.0-dev, libjson-glib-dev, libsoup-3.0-dev, libgnutls28-dev, libxml2-dev
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libollamaweb-dev_1.4.20-1_amd64.deb
-Size: 14050
-SHA256: d97f08786d173016a2c26df870d140aaebf9d787cdf69b5bd5615b802a381c7a
-SHA1: 115c9c9377157ede8b495a5c46dd1de765c1d413
-MD5sum: 8dceed271f31a0c018437cb747680a77
+Filename: pool/main/o/ollmchat/libollamaweb-dev_1.4.21-1_amd64.deb
+Size: 14126
+SHA256: 6bef2e478a2db2224218de768c0537c653b74f7e3ecdde3588fd17937400597a
+SHA1: f79222aa9c57b57135d1152d844ba48af0551b47
+MD5sum: 12a745ed471e2f3d03b57d1a700e4623
 Description: Development files for libollamaweb
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -989,7 +989,7 @@ Description: Development files for libollamaweb
 
 Package: libollamaweb1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 128
@@ -1000,11 +1000,11 @@ Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libollamaweb1_1.4.20-1_amd64.deb
-Size: 46702
-SHA256: 41a3903c047ae1304f1c144d8ef2e150a30f416bc6ae027fd04309226a3c063b
-SHA1: da3c8c7e8a52b692dad2f3b954f4d144b1f92aff
-MD5sum: 8df0d484d0ca73309fd8a2e340c95541
+Filename: pool/main/o/ollmchat/libollamaweb1_1.4.21-1_amd64.deb
+Size: 46838
+SHA256: 0ce4bf64aae93c6f69af6af6ff9d6ecd5282d3a843db2caf01f1d4297d722cd4
+SHA1: bc7c39b76c14a02e19273ca4ad75b544a09cdb40
+MD5sum: 68a3c767b738f74708e72035667bc26d
 Description: Ollama HTTP client library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1013,22 +1013,22 @@ Description: Ollama HTTP client library for OLLMchat
 
 Package: libollmchat-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 858
-Depends: libollmchat1 (= 1.4.20-1), libocsqlite-dev (= 1.4.20-1), libocmarkdown-dev (= 1.4.20-1), libollamaweb-dev (= 1.4.20-1), libocrpc-dev (= 1.4.20-1)
+Depends: libollmchat1 (= 1.4.21-1), libocsqlite-dev (= 1.4.21-1), libocmarkdown-dev (= 1.4.21-1), libollamaweb-dev (= 1.4.21-1), libocrpc-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libollmchat-dev_1.4.20-1_amd64.deb
-Size: 47410
-SHA256: cc176d0ddef8651d49fa1c6abc21fc6078a74e90082fe57df26a99ef0ff89a35
-SHA1: a2bcb0489983ce522a371411487be5e666843de2
-MD5sum: 0bfc3df888f77b01cb51c9c6a4132e3d
+Filename: pool/main/o/ollmchat/libollmchat-dev_1.4.21-1_amd64.deb
+Size: 47492
+SHA256: 1b656fa1073c047a682735190aac03313c106c53cb78d7abef6d5bfe990259ac
+SHA1: 4b611ac403595d99167ac35aa59532f6e7dfb9cc
+MD5sum: 8490ae58d4f664509f0345bf4554f3de
 Description: Development files for libollmchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1037,22 +1037,22 @@ Description: Development files for libollmchat
 
 Package: libollmchat1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1788
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.5.9), libocsqlite1 (= 1.4.20-1), libocmarkdown1 (= 1.4.20-1), libollamaweb1 (= 1.4.20-1), libocrpc1 (= 1.4.20-1)
+Installed-Size: 1792
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.76.0), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.5.9), libocsqlite1 (= 1.4.21-1), libocmarkdown1 (= 1.4.21-1), libollamaweb1 (= 1.4.21-1), libocrpc1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libollmchat1_1.4.20-1_amd64.deb
-Size: 400308
-SHA256: 6e95bffe102e2e5f35ee2d74589255fab0144626efc0423c7e7a0e314a451d6c
-SHA1: 32a37c969e19ccc1fbb55709d507dca0c73c8404
-MD5sum: 47df03336bcc1375289c295cdb6c0ada
+Filename: pool/main/o/ollmchat/libollmchat1_1.4.21-1_amd64.deb
+Size: 400682
+SHA256: 85eca67a17c06f6511367564f51472630f0e3993a5c1d9bc04a1c7170b746c00
+SHA1: 57c75768a5bcdbcb07a7bd8707c13b22599a94c8
+MD5sum: 9f51b0bff04dfd0e02561928d32e92c8
 Description: Base library for Ollama/OpenAI API access
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1061,22 +1061,22 @@ Description: Base library for Ollama/OpenAI API access
 
 Package: libollmchatgtk-dev
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 95
-Depends: libollmchatgtk1 (= 1.4.20-1), libollmchat-dev (= 1.4.20-1), libocmarkdowngtk-dev (= 1.4.20-1)
+Depends: libollmchatgtk1 (= 1.4.21-1), libollmchat-dev (= 1.4.21-1), libocmarkdowngtk-dev (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libdevel
-Filename: pool/main/o/ollmchat/libollmchatgtk-dev_1.4.20-1_amd64.deb
-Size: 18910
-SHA256: e423bea3c3b22b3a945c868d60a6ede8ea1fed7c4ae460c07e36e2129dd697a6
-SHA1: bc396e093a110b22380434df0bd9ed02d6f09063
-MD5sum: a5c016e9ffe7ed244dd4c1c5372499ab
+Filename: pool/main/o/ollmchat/libollmchatgtk-dev_1.4.21-1_amd64.deb
+Size: 18982
+SHA256: 4887c47efdad3ae966733e3cad502baac615b49b1a031d3b8b5bd86a0b897a6a
+SHA1: afc33f252c2e6c55f62ed4438817544989f14237
+MD5sum: 32ad4cf103cc1d580ebb91be845724e6
 Description: Development files for libollmchatgtk
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1085,22 +1085,22 @@ Description: Development files for libollmchatgtk
 
 Package: libollmchatgtk1
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 239
-Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.0.0), libjson-glib-1.0-0 (>= 1.5.2), libsecret-1-0 (>= 0.7), libollmchat1 (= 1.4.20-1), libocmarkdown1 (= 1.4.20-1), libocmarkdowngtk1 (= 1.4.20-1)
+Depends: libc6 (>= 2.4), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.76.0), libgtk-4-1 (>= 4.0.0), libjson-glib-1.0-0 (>= 1.5.2), libsecret-1-0 (>= 0.7), libollmchat1 (= 1.4.21-1), libocmarkdown1 (= 1.4.21-1), libocmarkdowngtk1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: libs
-Filename: pool/main/o/ollmchat/libollmchatgtk1_1.4.20-1_amd64.deb
-Size: 75938
-SHA256: 3890aeac708d88d434155db25bde02101dfada16cd80fe73f11789cda8b48eed
-SHA1: c6aa0e90c485cec5f6f92df54252f8f08ce7c78a
-MD5sum: 1d610b79eea2702debcacef9d8339c32
+Filename: pool/main/o/ollmchat/libollmchatgtk1_1.4.21-1_amd64.deb
+Size: 75988
+SHA256: 1dc07d6a56fbf693740b271031be6ff6c01d7abfc39546782b455f51ad5aece0
+SHA1: 7d213cbb3d868ee2b83adf6a94bd8b8515673653
+MD5sum: 8e5805a0ac29bd9ecc2a43cdfeb6b03c
 Description: GTK chat widget library for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1533,21 +1533,21 @@ Description: WebKitGTK 6.0 runtime with WebDriver interactions (parallel install
 Original-Maintainer: Debian WebKit Maintainers <pkg-webkit-maintainers@lists.alioth.debian.org>
 
 Package: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 5550
-Depends: libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.38), libgee-0.8-2 (>= 0.14.0), libgit2-glib-1.0-0 (>= 0.22.8), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.7.2), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libsqlite3-0 (>= 3.5.9), libtree-sitter0.25 (>= 0.19), libollmchat1 (= 1.4.20-1), libollmchatgtk1 (= 1.4.20-1), liboccoder1 (= 1.4.20-1), liboctools1 (= 1.4.20-1), libocmcp1 (= 1.4.20-1), libocvector2-1 (= 1.4.20-1), libocfiles1 (= 1.4.20-1), libocrpc1 (= 1.4.20-1), libocsqlite1 (= 1.4.20-1), libocmarkdown1 (= 1.4.20-1), libocmarkdowngtk1 (= 1.4.20-1), libollamaweb1 (= 1.4.20-1), libochf1 (= 1.4.20-1), libocwebkit1 (= 1.4.20-1), libocbwrap1 (= 1.4.20-1)
+Depends: libadwaita-1-0 (>= 1.6~beta), libc6 (>= 2.38), libgee-0.8-2 (>= 0.14.0), libgit2-glib-1.0-0 (>= 0.22.8), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.7.2), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libsqlite3-0 (>= 3.5.9), libtree-sitter0.25 (>= 0.19), libollmchat1 (= 1.4.21-1), libollmchatgtk1 (= 1.4.21-1), liboccoder1 (= 1.4.21-1), liboctools1 (= 1.4.21-1), libocmcp1 (= 1.4.21-1), libocvector2-1 (= 1.4.21-1), libocfiles1 (= 1.4.21-1), libocrpc1 (= 1.4.21-1), libocsqlite1 (= 1.4.21-1), libocmarkdown1 (= 1.4.21-1), libocmarkdowngtk1 (= 1.4.21-1), libollamaweb1 (= 1.4.21-1), libochf1 (= 1.4.21-1), libocwebkit1 (= 1.4.21-1), libocbwrap1 (= 1.4.21-1)
 Recommends: bubblewrap, ollmchat-tools
 Conflicts: ollmchat-remote-only
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: gnome
-Filename: pool/main/o/ollmchat/ollmchat_1.4.20-1_amd64.deb
-Size: 678608
-SHA256: 63d655a7a2c452ee5c143fcbc63e7211723f832a67afb4acb7d28fa9776cb1c4
-SHA1: 175eb668103ecdf8a6d6aee88da86f05ffbcf1eb
-MD5sum: 16972f6eaf0efb44ede159f61334eabb
+Filename: pool/main/o/ollmchat/ollmchat_1.4.21-1_amd64.deb
+Size: 678274
+SHA256: e465b0544a5207ef7a558ab544078bde4b9e3a2e446062c69f0829454bce0332
+SHA1: 8f823d21604387db8c19ffc7f0b9c4aee15c1d72
+MD5sum: df1204d125dcf0165eb9b042a9740b36
 Description: OLLMchat - LLM chat application
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1562,18 +1562,18 @@ Description: OLLMchat - LLM chat application
 
 Package: ollmchat-doc
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 827
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: doc
-Filename: pool/main/o/ollmchat/ollmchat-doc_1.4.20-1_amd64.deb
-Size: 723922
-SHA256: f8c1884934aa2f1d10cbab8d86ddb4a750d0af53ae797b6a03ce9c2cdb91bb2f
-SHA1: 0bf2932b5643f40c67b11cf841db9718bf1db310
-MD5sum: f26b8b6941f81cd6771e40861b1be69a
+Filename: pool/main/o/ollmchat/ollmchat-doc_1.4.21-1_amd64.deb
+Size: 724384
+SHA256: f74437534b9630ac1c24498cf804d46c15235d3e81b0b79eba817e3b0a8eddad
+SHA1: 6c1187189fef4307b6ef58ab7b529d632ed19602
+MD5sum: 2543802df1a4e92921eac8c3c0e39203
 Description: Example and test executables for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1583,20 +1583,20 @@ Description: Example and test executables for OLLMchat
 
 Package: ollmchat-remote-only
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 19406
+Installed-Size: 19432
 Depends: libadwaita-1-0 (>= 1.6~beta), libatspi2.0-0t64 (>= 2.9.90), libavahi-gobject0 (>= 0.6.22), libblas3 | libblas.so.3, libc6 (>= 2.43), libcairo2 (>= 1.2.4), libffi8 (>= 3.4), libgcc-s1 (>= 3.4), libgee-0.8-2 (>= 0.14.0), libgirepository-2.0-0 (>= 2.85.1), libgit2-glib-1.0-0 (>= 0.22.8), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.7.2), libgomp1 (>= 6), libgtk-4-1 (>= 4.12.0), libgtksourceview-5-0 (>= 5.2.0), libjavascriptcoregtk-6.0-1, libjson-glib-1.0-0 (>= 1.5.2), liblapack3 | liblapack.so.3, libpango-1.0-0 (>= 1.14.0), libseccomp2 (>= 2.5.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.1.1), libsqlite3-0 (>= 3.6.11), libstdc++6 (>= 14), libtree-sitter0.25 (>= 0.19), libwebkitgtk-6.0-webdriver4 (>= 2.52.6-0ubuntu0.26.04.2+webdriver7), libxml2-16 (>= 2.14.1)
 Conflicts: libocbwrap-dev, libocbwrap1, liboccoder-dev, liboccoder1, libocfiles-dev, libocfiles1, libochf-dev, libochf1, libocmarkdown-dev, libocmarkdown1, libocmarkdowngtk-dev, libocmarkdowngtk1, libocmcp-dev, libocmcp1, libocrpc-dev, libocrpc1, libocsqlite-dev, libocsqlite1, liboctools-dev, liboctools1, libocvector2-1, libocvector2-dev, libocwebkit-dev, libocwebkit1, libollamaweb-dev, libollamaweb1, libollmchat-dev, libollmchat1, libollmchatgtk-dev, libollmchatgtk1, ollmchat, ollmchat-doc, ollmchat-tools
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: gnome
-Filename: pool/main/o/ollmchat/ollmchat-remote-only_1.4.20-1_amd64.deb
-Size: 3552036
-SHA256: db637ec94114f8b1e7a33b9d53d21afc2205a468f7d878e712b4a5649bd592d5
-SHA1: e7341962d0065f3aaf73656c2b96bd1f7eb621b2
-MD5sum: d34387667a0736d170e60740a1dc8031
+Filename: pool/main/o/ollmchat/ollmchat-remote-only_1.4.21-1_amd64.deb
+Size: 3555968
+SHA256: 5672feaca633bbd9fb674d5f68fa0ea318f2c9684e0e8f2f37e9f0529e454c44
+SHA1: d0e6636e97ab2412591116a71075c97d47fd942c
+MD5sum: cdfe6cc3f7fa0765935487b5f67aa01a
 Description: OLLMchat - LLM chat application (remote backends only)
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
@@ -1611,22 +1611,22 @@ Description: OLLMchat - LLM chat application (remote backends only)
 
 Package: ollmchat-tools
 Source: ollmchat
-Version: 1.4.20-1
+Version: 1.4.21-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 50
-Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.12.0), libocmarkdown1 (= 1.4.20-1)
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.12.0), libocmarkdown1 (= 1.4.21-1)
 Conflicts: ollmchat-remote-only
 Breaks: ollmchat (<< 1.3.0-1)
 Replaces: ollmchat (<< 1.3.0-1)
 Homepage: https://github.com/roojs/OLLMchat
 Priority: optional
 Section: utils
-Filename: pool/main/o/ollmchat/ollmchat-tools_1.4.20-1_amd64.deb
-Size: 17300
-SHA256: 70e246479792f010397d2db7ad15e73cee49dca1e8c235e77c88d4fdc5299630
-SHA1: 2c08643a2b023db8c11c2181b86cd123919f44dd
-MD5sum: 4533f8ae39ffa8c9a58ed25ba127e81e
+Filename: pool/main/o/ollmchat/ollmchat-tools_1.4.21-1_amd64.deb
+Size: 17374
+SHA256: ecf032fca2a9c27ade915d26f3d2642fa058698b27ac96b242bcbef88c36fa49
+SHA1: 6038727e4ff9430d66e6767b9db231e4d1c7a2c5
+MD5sum: c24ffe38256fc2be34c1ddf8f2ca50fc
 Description: Command-line tools for OLLMchat
  OLLMchat is a GTK chat application with LLM access, tool integration,
  and embeddable libraries for other applications.
