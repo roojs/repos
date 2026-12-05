@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: questing
-Date: Fri, 04 Dec 2026 14:21:09 UTC
+Date: Sat, 05 Dec 2026 15:14:47 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- 4c3aeb70d6ba8851a186eea104fa8330 77259 main/binary-amd64/Packages
- 147f5052e032b90bdee66df226205d0c 16616 main/binary-amd64/Packages.gz
+ fbbccaa53561432d8569ceefb7573888 77259 main/binary-amd64/Packages
+ b0c8c49936597632c8e900857c095061 16627 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 2a8a29bb71b5c61ed18f63a6518672132b8e4d47 77259 main/binary-amd64/Packages
- 8562ffcacd42977ebb3cb5ade8a52f9b1aa960f5 16616 main/binary-amd64/Packages.gz
+ 4578c4c5e0fce9e73daa3e2960c5ed911170c535 77259 main/binary-amd64/Packages
+ 8bdfeca073362f14594576e378d644716fdbe26c 16627 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- 004be1cecf5c1e914d0def9000178bf12a208bcb15d150b3bb0cd627c16162c8 77259 main/binary-amd64/Packages
- a9b26101b04b6580fe9e2de6c79459266a2b1cac9f4a37f4b3cb53598efc9f0e 16616 main/binary-amd64/Packages.gz
+ c0fbf2f279fb1fe84314177a67f6f16a5ad1b871eccdce2d2efeab804bb7ad57 77259 main/binary-amd64/Packages
+ d29be3992a8d5ee7522f73dd0923298a7bf979b8e4a58f01e6248c0d8fb44e49 16627 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCaxLMVQAKCRADhhQ8Yzk0
-cCBdAP9Xw2O9hGjHjn2P3VPFEhobtJ5E8e/SBBZBXUEXwSKmZgEAn0fgD59Ynfok
-uNLCu9+Vdmkr7mgsvz9vWMUqqPid5Q4=
-=o4eC
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCaxQqZwAKCRADhhQ8Yzk0
+cHolAP9Nf0vYe9o2GO2fXyWNnH5Ur3uSVdg0wWDFnVI6Fy/ctAD/Vp7fSsAtie3C
+j/YQ1f3pUcvfZN6LcHSgXsi6RpSwBg0=
+=za8y
 -----END PGP SIGNATURE-----

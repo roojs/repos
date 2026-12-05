@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: trixie
-Date: Fri, 04 Dec 2026 14:21:09 UTC
+Date: Sat, 05 Dec 2026 15:14:47 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- bf15fa4838b1d1051bf0b1ada8c6b20d 76742 main/binary-amd64/Packages
- 854e87683009818e6fadf37c1fce9f0f 16581 main/binary-amd64/Packages.gz
+ 19cd319cd9cc31c35de3edaad73c6d8e 76743 main/binary-amd64/Packages
+ eca94395cca0f885c2182772436a2e0d 16565 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 06f7c7b1090aff2db6d96489dd243f59c5add0ab 76742 main/binary-amd64/Packages
- 63feeecdc0589af05867ba93db9387a69319e571 16581 main/binary-amd64/Packages.gz
+ 35580bf04bbcd66b70032b6034aac458d4ffe8b9 76743 main/binary-amd64/Packages
+ 9ad014d7306b4d7d761e6b6008c9b45b9436afb5 16565 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- 4447312e3623792d6876540ed2f146e4167f23967c5cb54bd31d839caaa1983f 76742 main/binary-amd64/Packages
- 1015fb6c7487aa06fbb1d472bc25d2a61e38098d1ad03b8224693f2cc0995ba5 16581 main/binary-amd64/Packages.gz
+ f558156d60363cb87ed66651a9cf82eef570b6488ba35917d0f6fdb2ebbd1147 76743 main/binary-amd64/Packages
+ 863d801fe5eee357f88eecd1599a86585c25fa2b3fc06071ccf459f60054cc5e 16565 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCaxLMVgAKCRADhhQ8Yzk0
-cDy5AQCJqUYXDIDso8pMPeVTBWRBcTNkP9cNzDsgCWZDWdcNIgD/cbOvEUy0mKlA
-DsfC4ImrovrY7fQ/ePoMSB/Q9HLmAQU=
-=nx6y
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCaxQqaAAKCRADhhQ8Yzk0
+cAx4AP0XGAUhJAEI6RwGcTXjdWSi5tLqk4O9ruTYL54F03jRawD/eKtUAQrD9GYw
+K6RwJLdSjXcIM6puoNg8eT5xJWGGAAU=
+=wTws
 -----END PGP SIGNATURE-----
