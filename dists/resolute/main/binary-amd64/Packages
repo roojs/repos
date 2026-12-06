@@ -90,22 +90,22 @@ Description: IBus speech dictation engine using sherpa-onnx
 
 Package: libggml-dev
 Source: ggml
-Version: 1.1.1-2
+Version: 1.2.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 248
-Depends: libggml1 (= 1.1.1-2)
+Installed-Size: 252
+Depends: libggml1 (= 1.2.0-1)
 Breaks: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Replaces: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libdevel
-Filename: pool/main/g/ggml/libggml-dev_1.1.1-2_amd64.deb
-Size: 47952
-SHA256: 8af4990430afc2a7d2329aebb2f4f35424d79dd03df155c614f5ebaee9aa435f
-SHA1: 586421bbf7ca7fd4f7ea0e6079e18bb684a5f645
-MD5sum: d0afea6ffe9baf329c3d5a8bf01c1776
+Filename: pool/main/g/ggml/libggml-dev_1.2.0-1_amd64.deb
+Size: 49040
+SHA256: 47c5cea3a2aecd45b1285c9e320b60b4098d769e1e4d199bd8f09a2e5b4352b8
+SHA1: 68729e70a4a56a157bfbe6dce9584e5c534baecb
+MD5sum: 88abba09fee8459c2a13877e9c0a4f43
 Description: Tensor library for machine learning - development files
  ggml is a tensor library for machine learning with the following features:
  .
@@ -124,10 +124,10 @@ Description: Tensor library for machine learning - development files
 
 Package: libggml1
 Source: ggml
-Version: 1.1.1-2
+Version: 1.2.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 16605
+Installed-Size: 16806
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libstdc++6 (>= 11)
 Suggests: libggml1-backend-blas, libggml1-backend-cuda, libggml1-backend-hip, libggml1-backend-rpc, libggml1-backend-vulkan
 Breaks: libggml, libggml1-backend-cpu
@@ -136,11 +136,11 @@ Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1_1.1.1-2_amd64.deb
-Size: 1837196
-SHA256: 65f17782d6ec41e0e5291e56d039d5b70a608f59966ec6442d6a818209279ee5
-SHA1: 789bd4f0e441f3b3175e040f70c2211ca9ed6a62
-MD5sum: 628331c6b6c8da617246c69c81e2aadd
+Filename: pool/main/g/ggml/libggml1_1.2.0-1_amd64.deb
+Size: 1854892
+SHA256: 978c661a1231a7e93b9f9136658f7843828824c4a0fda2cf6d8b5cc1ea785dc3
+SHA1: b23667825b8b7f3fd2c9ef0b5cb497cea16dbace
+MD5sum: 45c7c8143af167de7ae5c05b072c1d2b
 Description: Tensor library for machine learning - libraries
  ggml is a tensor library for machine learning with the following features:
  .
@@ -159,22 +159,22 @@ Description: Tensor library for machine learning - libraries
 
 Package: libggml1-backend-blas
 Source: ggml
-Version: 1.1.1-2
+Version: 1.2.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 69
-Depends: libggml1 (= 1.1.1-2), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Depends: libggml1 (= 1.2.0-1), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.1.1-2)
+Provides: libggml1-backend (= 1.2.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-blas_1.1.1-2_amd64.deb
-Size: 24016
-SHA256: 13d3f9d7c09ad974a4e1b3ae289632c17b209c47def3f5db4b30b7fabd71fbb3
-SHA1: fef2fc279888234ce390044b4ca600a842e17eb7
-MD5sum: 158a76d4b892c26f139c0532b858314e
+Filename: pool/main/g/ggml/libggml1-backend-blas_1.2.0-1_amd64.deb
+Size: 24348
+SHA256: 543914e3e20c384236b943942c87dff64c6b16621b4968f1d766ae2bc72bb2ae
+SHA1: aec2ccba3bfef297f90e8404409c6c3f1eb12b07
+MD5sum: b31b78457c5ee92c2ac21e22dc229207
 Description: Tensor library for machine learning - BLAS backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -193,22 +193,22 @@ Description: Tensor library for machine learning - BLAS backend
 
 Package: libggml1-backend-rpc
 Source: ggml
-Version: 1.1.1-2
+Version: 1.2.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 277
-Depends: libggml1 (= 1.1.1-2), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Installed-Size: 293
+Depends: libggml1 (= 1.2.0-1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.1.1-2)
+Provides: libggml1-backend (= 1.2.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-rpc_1.1.1-2_amd64.deb
-Size: 91588
-SHA256: c853cc29de02f5a897874a25a29c1c5dd95a8380bfc4305a2bce4f5b0208d3d2
-SHA1: 52366e66fa697b734796471696a283fead8b7070
-MD5sum: cb3a01561c2ffe1c36447efa2e59b46f
+Filename: pool/main/g/ggml/libggml1-backend-rpc_1.2.0-1_amd64.deb
+Size: 95740
+SHA256: c64d2ca7ad489fea424bbb1255bb73c0e4eab8dc925354deb940e913c68b6de5
+SHA1: 5980cc7dee827dd960cffd5f203e4873f22aa9f7
+MD5sum: 20616736260cef64171188cb64daa792
 Description: Tensor library for machine learning - RPC backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -227,22 +227,22 @@ Description: Tensor library for machine learning - RPC backend
 
 Package: libggml1-backend-vulkan
 Source: ggml
-Version: 1.1.1-2
+Version: 1.2.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 44373
-Depends: libggml1 (= 1.1.1-2), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
+Installed-Size: 42785
+Depends: libggml1 (= 1.2.0-1), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
 Suggests: mesa-vulkan-drivers, nvidia-vulkan-icd
-Provides: libggml1-backend (= 1.1.1-2)
+Provides: libggml1-backend (= 1.2.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.1.1-2_amd64.deb
-Size: 4636756
-SHA256: 5ecd27532a5e36e8f1d0725daea311ffd97a5e92d91435c49dc17c807fc5addf
-SHA1: 7c4300ac0adc713a840f411aa003cc7b8e34a4f0
-MD5sum: 8a62b584aa166ec7fccbfaa118afe4ba
+Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.2.0-1_amd64.deb
+Size: 5036332
+SHA256: 85a75b8a2dcf81eefe86182fc61d27625061df523302a067aaffd6100b8b6b0e
+SHA1: 3ed9cb2d1ab39e8d84fede3d281e01cc1aa7355c
+MD5sum: 3306fc15c46ed3a8ca18ca883e93557a
 Description: Tensor library for machine learning - Vulkan backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -261,22 +261,22 @@ Description: Tensor library for machine learning - Vulkan backend
 
 Package: libllama-dev
 Source: llama.cpp
-Version: 1:1.1.0+dfsg-2
+Version: 1:1.1.1+dfsg-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 195
-Depends: libllama1 (= 1:1.1.0+dfsg-2), libggml-dev (>= 1.1.1)
+Depends: libllama1 (= 1:1.1.1+dfsg-1), libggml-dev (>= 1.1.1)
 Breaks: llama.cpp (<< 5882+dfsg-3~exp1)
 Replaces: llama.cpp (<< 5882+dfsg-3~exp1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/llama.cpp/
 Priority: optional
 Section: libdevel
-Filename: pool/main/l/llama.cpp/libllama-dev_1.1.0+dfsg-2_amd64.deb
-Size: 47600
-SHA256: 05d2ac88a9e3ad285b422d9b4a807ff7b08f0be6f3a53de99c7bd65befd8d845
-SHA1: f7c4d4355f93e4423fa43f27b4c6814d97dab81c
-MD5sum: f0d6185dc6469ccd0e4f646711eee204
+Filename: pool/main/l/llama.cpp/libllama-dev_1.1.1+dfsg-1_amd64.deb
+Size: 47712
+SHA256: 55ebf26a6bf38c98d1b26442ccd45cf59df5699afbbe4ee68abc7a79f6052f84
+SHA1: 208d8238288b8d7600c5f08605c0a3476f94ddaf
+MD5sum: 59ebec51d8bda7ba2120ad5581f1ede9
 Description: LLM inference in C/C++ - headers and development files
  The main goal of llama.cpp is to enable LLM inference with minimal setup and
  state-of-the-art performance on a wide range of hardware - locally and in the
@@ -345,22 +345,22 @@ Description: LLM inference in C/C++ - libraries
 
 Package: libllama1
 Source: llama.cpp
-Version: 1:1.1.0+dfsg-2
+Version: 1:1.1.1+dfsg-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 14381
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.4), libggml1 (>= 1.1.1), libssl3t64 (>= 3.4.0), libstdc++6 (>= 14)
+Installed-Size: 14581
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.4), libggml1 (>= 1.2.0), libssl3t64 (>= 3.4.0), libstdc++6 (>= 14)
 Breaks: llama.cpp (<< 5882+dfsg-3~exp1)
 Replaces: llama.cpp (<< 5882+dfsg-3~exp1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/llama.cpp/
 Priority: optional
 Section: libs
-Filename: pool/main/l/llama.cpp/libllama1_1.1.0+dfsg-2_amd64.deb
-Size: 4023916
-SHA256: 08b932fb21d2bc73d3e1f11f2ac09994adec52741863789b7c4b4304524ae5a6
-SHA1: 36b2b9d3e614fb1e7e8378721a338555a6fe3f26
-MD5sum: d7560011ca138e04d8256017fdb028bd
+Filename: pool/main/l/llama.cpp/libllama1_1.1.1+dfsg-1_amd64.deb
+Size: 4077320
+SHA256: cc866afe73b0eac79fd84491ebd301b3b005d34c5528cdbfa2467c3af8e0a9a1
+SHA1: 4a6fc952b6fdae0521bc96c6acda75c8374488c6
+MD5sum: cd070cb229b115c57e3931606a23deda
 Description: LLM inference in C/C++ - libraries
  The main goal of llama.cpp is to enable LLM inference with minimal setup and
  state-of-the-art performance on a wide range of hardware - locally and in the

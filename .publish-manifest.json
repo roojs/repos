@@ -824,38 +824,38 @@
     "llama.cpp": {
       "tag": "1:0.9.0+dfsg-1",
       "packages": {
-        "libggml-dev_1.1.1-2_amd64.deb": {
-          "sha256": "8af4990430afc2a7d2329aebb2f4f35424d79dd03df155c614f5ebaee9aa435f",
+        "libggml-dev_1.2.0-1_amd64.deb": {
+          "sha256": "47c5cea3a2aecd45b1285c9e320b60b4098d769e1e4d199bd8f09a2e5b4352b8",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-blas_1.1.1-2_amd64.deb": {
-          "sha256": "13d3f9d7c09ad974a4e1b3ae289632c17b209c47def3f5db4b30b7fabd71fbb3",
+        "libggml1-backend-blas_1.2.0-1_amd64.deb": {
+          "sha256": "543914e3e20c384236b943942c87dff64c6b16621b4968f1d766ae2bc72bb2ae",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-rpc_1.1.1-2_amd64.deb": {
-          "sha256": "c853cc29de02f5a897874a25a29c1c5dd95a8380bfc4305a2bce4f5b0208d3d2",
+        "libggml1-backend-rpc_1.2.0-1_amd64.deb": {
+          "sha256": "c64d2ca7ad489fea424bbb1255bb73c0e4eab8dc925354deb940e913c68b6de5",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-vulkan_1.1.1-2_amd64.deb": {
-          "sha256": "5ecd27532a5e36e8f1d0725daea311ffd97a5e92d91435c49dc17c807fc5addf",
+        "libggml1-backend-vulkan_1.2.0-1_amd64.deb": {
+          "sha256": "85a75b8a2dcf81eefe86182fc61d27625061df523302a067aaffd6100b8b6b0e",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1_1.1.1-2_amd64.deb": {
-          "sha256": "65f17782d6ec41e0e5291e56d039d5b70a608f59966ec6442d6a818209279ee5",
+        "libggml1_1.2.0-1_amd64.deb": {
+          "sha256": "978c661a1231a7e93b9f9136658f7843828824c4a0fda2cf6d8b5cc1ea785dc3",
           "suites": [
             "resolute"
           ]
         },
-        "libllama-dev_1.1.0+dfsg-2_amd64.deb": {
-          "sha256": "05d2ac88a9e3ad285b422d9b4a807ff7b08f0be6f3a53de99c7bd65befd8d845",
+        "libllama-dev_1.1.1+dfsg-1_amd64.deb": {
+          "sha256": "55ebf26a6bf38c98d1b26442ccd45cf59df5699afbbe4ee68abc7a79f6052f84",
           "suites": [
             "resolute"
           ]
@@ -866,8 +866,8 @@
             "resolute"
           ]
         },
-        "libllama1_1.1.0+dfsg-2_amd64.deb": {
-          "sha256": "08b932fb21d2bc73d3e1f11f2ac09994adec52741863789b7c4b4304524ae5a6",
+        "libllama1_1.1.1+dfsg-1_amd64.deb": {
+          "sha256": "cc866afe73b0eac79fd84491ebd301b3b005d34c5528cdbfa2467c3af8e0a9a1",
           "suites": [
             "resolute"
           ]
