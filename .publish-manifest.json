@@ -1817,15 +1817,15 @@
     "faiss": {
       "tag": "opensuse-tumbleweed",
       "packages": {
-        "faiss-devel-1.15.1-1.2.x86_64.rpm": {
-          "sha256": "794bf6b3d87a2fd484021634da569c4068a445f3ac7e809d7db14e515faa13cc",
+        "faiss-devel-1.15.1-1.3.x86_64.rpm": {
+          "sha256": "af53164ba6aadcc2e144360a62265703291f84b6e294255f520e0ff9ac0ce69a",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libfaiss-1.15.1-1.2.x86_64.rpm": {
-          "sha256": "5acb2e947b5a1338fbc2c0ff44923784a6512a53265c1c00ae58582576a626f3",
+        "libfaiss-1.15.1-1.3.x86_64.rpm": {
+          "sha256": "e852cab6f06d4ab302c3298b6e3af6971ef11dd7b1c0d0ead7fd0e9b30c02ee1",
           "arch": "x86_64",
           "fedora": [
             44
