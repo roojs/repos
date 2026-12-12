@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: resolute
-Date: Sat, 12 Dec 2026 12:19:54 UTC
+Date: Sat, 12 Dec 2026 21:31:58 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
@@ -22,8 +22,8 @@ SHA256:
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCax076gAKCRADhhQ8Yzk0
-cO/pAP0VpQkSwb1MD2+H4V5ELbc9zxe6j7xeLNedMoIbcQqHegD/apRxxlEGOORE
-DOPCy/9XATrdnqQZ98nW5POghbkmXQ8=
-=fq6D
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCax29TwAKCRADhhQ8Yzk0
+cE/dAQCY2K0ApNM8euxwMxzVp/RwuEdCCDSFWWPX39k/8hEHMwEAn7hj/GVz1XaB
+TuWyg6iRgCm4HDUMEnfgVG0h48aAews=
+=HL8z
 -----END PGP SIGNATURE-----
