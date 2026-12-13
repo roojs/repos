@@ -1,820 +1,820 @@
 {
   "debs": {
     "OLLMchat": {
-      "tag": "v1.4.25-packages",
+      "tag": "v1.4.26-packages",
       "packages": {
-        "libocbwrap-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "15ed1f6dc055957250c89f2f02d85ef070b7934d0fad788fc61ce38633a4d7dc",
+        "libocbwrap-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "6e7c45d42c64893cc674acc7190739ac526659c1cb21b669aa9cf3c007e82970",
           "suites": [
             "plucky"
           ]
         },
-        "libocbwrap-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "b8f9df1eafe5d1fb1210d755e5c3b9e555fbc0493e1093985c040b5d2ce58cab",
+        "libocbwrap-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "ea9d8134314b96ff0a48ffef24a9c75ef472b27ece66ef9643220efb66b38181",
           "suites": [
             "questing"
           ]
         },
-        "libocbwrap-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "5fd6e3dae8c94cb9214fa39cc3083a5904cafdf37b50f674b2a169f71250f24d",
+        "libocbwrap-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "75b7a06aca5d087cab665d4d3573891b7afcd812797d4a02abf38e7023b949de",
           "suites": [
             "trixie"
           ]
         },
-        "libocbwrap-dev_1.4.25-1_amd64.deb": {
-          "sha256": "50c55c1c4282277b82ea2419b6b577e6d10712bc9a621e9726ec8874053132bf",
+        "libocbwrap-dev_1.4.26-1_amd64.deb": {
+          "sha256": "c95edfc588920ed46801bee1eb7a680473b4ad1b85abff0b28457682ba3d0df7",
           "suites": [
             "resolute"
           ]
         },
-        "libocbwrap1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "e8ac242a0bdef6cba3a759df27f1b9ca49d894864a90a9eb50eb800e90c33daf",
+        "libocbwrap1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "df6e46eec0afd67afba3b7a3643f37e2d4d2660e3b6b5496bf632747aff5b1cf",
           "suites": [
             "plucky"
           ]
         },
-        "libocbwrap1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "d0dd96637f807b0ddf519a70a8afaa8da02a755aeaaf0033a3ecb62c76604f50",
+        "libocbwrap1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "6e8d5ce7d497aabf28c07544e703d5f0aa130b415155602ea15f185a273e9a53",
           "suites": [
             "questing"
           ]
         },
-        "libocbwrap1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "9cd1a1d35ba1d7b4949141c44d437dc4610fc1d462b7e604e47e92a1b4dc81b2",
+        "libocbwrap1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "65615b509ddaa24eeb73789d72553b77b3e61c10e1a0063d1ccef220bdb9860d",
           "suites": [
             "trixie"
           ]
         },
-        "libocbwrap1_1.4.25-1_amd64.deb": {
-          "sha256": "d0e67150d6dde38294458280e82d757105cb83a7803cfe82a21a0587ab3c0423",
+        "libocbwrap1_1.4.26-1_amd64.deb": {
+          "sha256": "8d0bdac12e6ede7cd978f3807805f2bdbe4861ee3e076f938d476052ed21be58",
           "suites": [
             "resolute"
           ]
         },
-        "liboccoder-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "f07ce24aab6aa05b27df9d0a4df84761f6d7974d8fce4e51e0e273c1ab690538",
+        "liboccoder-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "265dc3e4082f6d858003ed156719ad862e4f25863983db19de420bca7310fc1f",
           "suites": [
             "plucky"
           ]
         },
-        "liboccoder-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "c6fefc520a4e8cc7eaca69caaf006a4222700ad757d3a78fca7030643589486c",
+        "liboccoder-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "88c3b0b0cc6363c28500ed02f696ce9e2735d99988807442efe72694d5403c67",
           "suites": [
             "questing"
           ]
         },
-        "liboccoder-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "2101d1b4ab45a27ce169dbb59e10edcc621cc364c6d86f4d0ba7de4ec407547b",
+        "liboccoder-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "a979056d00b54afd221403ab8db356b918276bcbc86a76b4131dd2218427a207",
           "suites": [
             "trixie"
           ]
         },
-        "liboccoder-dev_1.4.25-1_amd64.deb": {
-          "sha256": "d14c078d3c88b54a82086563c3ca20dd24401cdedf3fa57c5d3a5f98d608754d",
+        "liboccoder-dev_1.4.26-1_amd64.deb": {
+          "sha256": "ecf5eead5ab6d57bde59c8c7d9c1b14056fbd63ece5838347d6c50451f5e5753",
           "suites": [
             "resolute"
           ]
         },
-        "liboccoder1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "33f6908ab5d5bcb206c68ec9c610fbec13e4a5ffd84d4b8787703bc20b1807eb",
+        "liboccoder1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "0a94fc80f457264113a3413d4c0213d5a2155a271dfdea6961ad4db13be0e9a6",
           "suites": [
             "plucky"
           ]
         },
-        "liboccoder1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "9437c1e517c5d0d4692883029702916847880d07cc81286b69e1873cdd1f049d",
+        "liboccoder1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "dfa4648de32ce4b11123ca0178cd2d994b3abb251ff3a539568791cf21983b65",
           "suites": [
             "questing"
           ]
         },
-        "liboccoder1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "90b529e9b55bab74b73154afaa47e3a0c3b9a88c6c773cedd5e32e48c0ca7e63",
+        "liboccoder1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "0250eda536cd4e5145e17ac7d602d8099d4a1dbfa2372e0f804e82524588b44d",
           "suites": [
             "trixie"
           ]
         },
-        "liboccoder1_1.4.25-1_amd64.deb": {
-          "sha256": "86f7f6725b999f5a3974235b66dc7c6c53d8054dbfbcad3cafb7ed1744051821",
+        "liboccoder1_1.4.26-1_amd64.deb": {
+          "sha256": "d7cc70e21b59fd89d476117e7d970257da46eef695439bb19aeef6b79de1f5e6",
           "suites": [
             "resolute"
           ]
         },
-        "libocfiles-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "e1d4c1f5e9bd63aaeb8287c167ef4ea028c93f43be3ed229ea54e5526f0daa9f",
+        "libocfiles-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "a356dc5db90ccecb5acf091391db66496f5d7fa6542a0eb0fc8ded06922f84d7",
           "suites": [
             "plucky"
           ]
         },
-        "libocfiles-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "8aa1045d89b5296da6b2d1262a564f58e5c1e2ba20de3804772b752a4a161c3f",
+        "libocfiles-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "f56eca16a7a45646232e2790be0c4909e7680b743d7b8041207d66fb84663b12",
           "suites": [
             "questing"
           ]
         },
-        "libocfiles-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "d3dfae40476128dc0cfa0fdaf6bf8a016f55c7976676b774aa0c17729dadc383",
+        "libocfiles-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "ce11b6ed0cec46727ad0d20b43037e3944996378b2d3d154e0c876adc341ab15",
           "suites": [
             "trixie"
           ]
         },
-        "libocfiles-dev_1.4.25-1_amd64.deb": {
-          "sha256": "c0a4d71ec4a155148b6360026e3a429e49cdcfa5b6ba4ac99cd75800762409f8",
+        "libocfiles-dev_1.4.26-1_amd64.deb": {
+          "sha256": "45b81a6487af913ebe17bd4101665ac6efa3a3a955e22694f6c7d80bbde33f11",
           "suites": [
             "resolute"
           ]
         },
-        "libocfiles1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "5e81da2cef2b0d35593bb08573a3f0a8f0b2abbc9c14f14f2f0d2379a2e29702",
+        "libocfiles1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "96e12e1a577246241e5006471d84be4d7d45d4f61300ad0ea1ad7e3d1e4c9cdc",
           "suites": [
             "plucky"
           ]
         },
-        "libocfiles1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "e5edbb4a6b70b942cf43652e5be9c6a2e50705c9ce9a9f0d5eb1c1acb6544b74",
+        "libocfiles1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "e87ca80b7b9e6fb0f7aabd03231018f0d4882d9d3e3bfa1c337033e40f1f4724",
           "suites": [
             "questing"
           ]
         },
-        "libocfiles1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "03102068a1ebcc20b1b799231c417814d1a6a1ae64e2aff0422ad2c064e92008",
+        "libocfiles1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "be898f8e59ffa192433a0fbaaa824ace081cc6cdcf6cee007aaac64373e5223f",
           "suites": [
             "trixie"
           ]
         },
-        "libocfiles1_1.4.25-1_amd64.deb": {
-          "sha256": "e5649dfe0d5656cbb4295dcf925829773b446ccfc2889294fb7ca6d8860cf6aa",
+        "libocfiles1_1.4.26-1_amd64.deb": {
+          "sha256": "f1e7fb8c27feb6470c4fac06ca8cc7cb9da02341737968cf124fd9648c6f074b",
           "suites": [
             "resolute"
           ]
         },
-        "libochf-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "ae323ee0ffe2590ce5f59f43e67dcb56d37bba2b897ceeb901a636f12101fa2d",
+        "libochf-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "fd5a183df43996a2242694814c768731c224bad681bcfddaea220f86bce75435",
           "suites": [
             "plucky"
           ]
         },
-        "libochf-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "aff6564ab381f25806d2b52dad1e34640859c1eb04a98254a02268566afc2045",
+        "libochf-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "297c9d57e7a3e7b5f5fbac8fab5ddb72a29ca3e66cb42956d2e1858fac8f9c78",
           "suites": [
             "questing"
           ]
         },
-        "libochf-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "da6e90c93a1cd77f39837c39071829d393eb6096028d8e88f45666ea387e754c",
+        "libochf-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "b974d3aee838c88ea6840dab9ad852d99a069ee21042577df01311348f77e6ed",
           "suites": [
             "trixie"
           ]
         },
-        "libochf-dev_1.4.25-1_amd64.deb": {
-          "sha256": "e61125fb5b872be81bc7b32ea8cb2434a1def264501b2ab9e678f69297c93c8c",
+        "libochf-dev_1.4.26-1_amd64.deb": {
+          "sha256": "f3ff2f06b36e77839e74f8e7754d27bfc54766951e0599ffd5cbbd5e6c83deda",
           "suites": [
             "resolute"
           ]
         },
-        "libochf1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "47f99d62f5f8b4eb9278000d1fd652d9345da03ad7faaef02807b95b7fe77634",
+        "libochf1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "8cece460f4e66b799fbd1a67cd6859f7206ec99850e3748a6b9a8ba92567795a",
           "suites": [
             "plucky"
           ]
         },
-        "libochf1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "f2967a0e6e90800f480168c3dd73229ceff7300f0a855b30a74a4127f4110cbc",
+        "libochf1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "c6f5fc0179d48d02630fc58e259cd6d92c1a4e7c1c0862066e465b3a69f45903",
           "suites": [
             "questing"
           ]
         },
-        "libochf1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "e4cfc2f5af559aeb81a69697b8f4091411dcc8c07f32edea5a2f87bfbb6e832a",
+        "libochf1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "685f9ad0110b43916d4ac17baf64ae7aebabb49d56f2f7f24e4ef274464e4503",
           "suites": [
             "trixie"
           ]
         },
-        "libochf1_1.4.25-1_amd64.deb": {
-          "sha256": "6f4336873a405a4beff46bc607de07f83074a4ec5d1802698b4ddbed073387d7",
+        "libochf1_1.4.26-1_amd64.deb": {
+          "sha256": "07bc546a00a95c2a94e60f0eb18344e4e2fed83bd0e60454b1962ce111312f8d",
           "suites": [
             "resolute"
           ]
         },
-        "libocmarkdown-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "017d9c59b77647349aa3a00ec64e2654087e90c533ee5117992efaa3db9e06f6",
+        "libocmarkdown-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "021acf174bfeb059b4d58391ab23f02b226599f0ba84a1a01e62dd970b223812",
           "suites": [
             "plucky"
           ]
         },
-        "libocmarkdown-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "1e5947571b56c7dc301353ddd15d36d82f31d4272d3459774155316ac0840b32",
+        "libocmarkdown-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "28c4c38efddbb89cd68cf1b8d069cf20709d28abcb8a73e06473efe4abdaeaf7",
           "suites": [
             "questing"
           ]
         },
-        "libocmarkdown-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "9d9edc5581979ffff6fa83dcbad53d5f7f75732c9719d659c3c247851f8411c8",
+        "libocmarkdown-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "3bbd12bb3d17bd8a5966ad81d48bc3c1b388bca3a09f9b30c8ed775239958b01",
           "suites": [
             "trixie"
           ]
         },
-        "libocmarkdown-dev_1.4.25-1_amd64.deb": {
-          "sha256": "0f0152b7cc0374f7eb4bcb6bf0616997ecf77cd998afe048a08dabf5fd645814",
+        "libocmarkdown-dev_1.4.26-1_amd64.deb": {
+          "sha256": "03bd392632f6038d020409fab5cc56c1f93913bf1e7028f9598beedd3f86acae",
           "suites": [
             "resolute"
           ]
         },
-        "libocmarkdown1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "1586d1450b2067aea4002cdb0127d5570e17fcddcda555520b243fb2db4fd81c",
+        "libocmarkdown1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "158b415ba80f981e6dc4c63bd29900265d1a0af1c5c62aa68f85186b8f250a1e",
           "suites": [
             "plucky"
           ]
         },
-        "libocmarkdown1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "22a29200fb9b6392bc8ec4861ef982faef6ddfcd099b6da1b67db48ab8eb79b9",
+        "libocmarkdown1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "f439c04563f41c4c799b929414caaa374951c0a31ffaec3f94b2667720e70697",
           "suites": [
             "questing"
           ]
         },
-        "libocmarkdown1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "d80a403520040703d3513e2048f830369d3efa149299d940a54a150c12cafe20",
+        "libocmarkdown1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "636577145c0971f7d557529bc2cc7a905f02bcc7e1f7f50fef0fd375a2692874",
           "suites": [
             "trixie"
           ]
         },
-        "libocmarkdown1_1.4.25-1_amd64.deb": {
-          "sha256": "57c2dc4ce260ec82a48404753b848057205a649a6ffdd9a252b61fdb00e8bc3a",
+        "libocmarkdown1_1.4.26-1_amd64.deb": {
+          "sha256": "5f282cd7cb61e42240638592ecfb27b7cb6338e6eb03092edcc6c683d294a06f",
           "suites": [
             "resolute"
           ]
         },
-        "libocmarkdowngtk-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "044729afb15bcc6f08ecb703acfb178bc951297501e8f9f08eaa0132c81f877f",
+        "libocmarkdowngtk-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "bff8e3d708beb87e501d5f802942e03a897a19c2366d0b647de944b51695834d",
           "suites": [
             "plucky"
           ]
         },
-        "libocmarkdowngtk-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "ac384f3cf451bd7b111d3da4cebc35a5204f23e5cc827bcfb214de440631c764",
+        "libocmarkdowngtk-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "e8e740b18b8812f3eb024a3ab8390cd4dfa271393fbbe80ff0b6bfa1044ae40a",
           "suites": [
             "questing"
           ]
         },
-        "libocmarkdowngtk-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "a8edde12b92478948337865f9590981f5ab88dc6da81d11931deb888ab09d4f2",
+        "libocmarkdowngtk-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "8800aa794d7379bee90334d1747077dc2a1d176e07e981a7caf0574ba6206899",
           "suites": [
             "trixie"
           ]
         },
-        "libocmarkdowngtk-dev_1.4.25-1_amd64.deb": {
-          "sha256": "c6d6a60f6836ae78ef3c1fec6a3b235e3e54eea147159639f52a16adce942be2",
+        "libocmarkdowngtk-dev_1.4.26-1_amd64.deb": {
+          "sha256": "a5dfc29ed9a2c8e569523a1667267376928fba2141051c2d313c549dfe91a405",
           "suites": [
             "resolute"
           ]
         },
-        "libocmarkdowngtk1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "049b426c6c3c9a12ad6f0f3529d0ca93e5ca4ba0954c118bbd3c16ba290ea1e8",
+        "libocmarkdowngtk1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "bbced4dadb2d8f9d1637d52f59247ccc46cfcefc7d9093794057a1b7136f30d3",
           "suites": [
             "plucky"
           ]
         },
-        "libocmarkdowngtk1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "7a752c6fdb352da78d14632cfcb43b9492bcee0c6e3205e625a1d08a3fcaba86",
+        "libocmarkdowngtk1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "3d7ad68b29878d8bd7f9792484eb42df75e0d2fa55b1a4fab2cd5a762fa4c4c8",
           "suites": [
             "questing"
           ]
         },
-        "libocmarkdowngtk1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "22d7d7139f2371c002d41506c98fbe0472ec231b871a331200428aca48ee884c",
+        "libocmarkdowngtk1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "821f0ce5c4c406bf7f0a2c8b14c3c8eeaed8c2cb88c618af1da34a748591aa6f",
           "suites": [
             "trixie"
           ]
         },
-        "libocmarkdowngtk1_1.4.25-1_amd64.deb": {
-          "sha256": "7d5614991198a8c4e8f6e26070d33ef5147caef8f993358507054100492a894f",
+        "libocmarkdowngtk1_1.4.26-1_amd64.deb": {
+          "sha256": "afc6b2fff058c039a0a236b26e9d551c0a80ccebaaa0ab0d030e6b0ec551da43",
           "suites": [
             "resolute"
           ]
         },
-        "libocmcp-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "bd75aa682a14764e268999dc382420b1ede7eeec9cbb7cad17c5778c6aa34062",
+        "libocmcp-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "1e712aa085a2c25d7e5c11f6f52ecdc5c89d9a7e41d238eae953158b44ba46f5",
           "suites": [
             "plucky"
           ]
         },
-        "libocmcp-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "70727ca22ef305f661d5bbfcd9784d8aa5d325824b50adb6bb69fd2733259147",
+        "libocmcp-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "5a110d7a16041b66a7d875d889a6a26fa07e43d9cbd5ed332f99b37173d33465",
           "suites": [
             "questing"
           ]
         },
-        "libocmcp-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "fb88f6ac30652f5b85e5b66e96b4cf11d418db869e5af4d04e15b4bab604669f",
+        "libocmcp-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "84d97fd3770b9e6b6ab05cd7f8ba1d2517dca386a43a86e3cffcb5603f9ff6b5",
           "suites": [
             "trixie"
           ]
         },
-        "libocmcp-dev_1.4.25-1_amd64.deb": {
-          "sha256": "f4c11dcf4e4f11f1e537cf58597dd314d0c7b54731c17e0ca9dd176a98feeb9b",
+        "libocmcp-dev_1.4.26-1_amd64.deb": {
+          "sha256": "68e8ac27d37e943130c01966033341fdf5223b115b4dd014faf1db044a0d4f50",
           "suites": [
             "resolute"
           ]
         },
-        "libocmcp1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "ee78488b248150dcfb1441499dbfd8214bc120ab7af9bac286acce2b0dedad34",
+        "libocmcp1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "c2db9eb531bc316260fc47958b76141d24c34c1e723ac1d00856e713aec56b15",
           "suites": [
             "plucky"
           ]
         },
-        "libocmcp1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "2f8bf9cf29ec28ce71b0f15c80a6728ead17ceaf7de2eb737dfb40c88bd97a74",
+        "libocmcp1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "06f77b2e913818fc9065ad00a27f0ca7dacbabb13d3080e90ad78d819e2d9fa7",
           "suites": [
             "questing"
           ]
         },
-        "libocmcp1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "5e540841fad0b94d428f26e1fb0753fe42d201c7a8b378629f5f2dea34431c3d",
+        "libocmcp1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "a2a4bfb3bea39152e84e216371b4bff04a01c8230aaee7f1409a989d1d0479f4",
           "suites": [
             "trixie"
           ]
         },
-        "libocmcp1_1.4.25-1_amd64.deb": {
-          "sha256": "a30617ec033e1fa65ac488f0fa7aa38cf5db0d4ee6ac1ab817ef6ee8daff62c8",
+        "libocmcp1_1.4.26-1_amd64.deb": {
+          "sha256": "a4fa06c7ad045d6327ca6acbfec2e6e71f71b5952e9c73a914b75d3a885461c3",
           "suites": [
             "resolute"
           ]
         },
-        "libocrpc-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "c5fadfab148938c3d5ea41201da20556ee80b09fef899107f7812938feab0783",
+        "libocrpc-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "2afcafede162cd49e9577af9b534d1a82325c1f3df4740b7cc63d30da9ac7b47",
           "suites": [
             "plucky"
           ]
         },
-        "libocrpc-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "c861382fce84e079a3fb0568bbcb8a30b65dd1216d98edb8fb37492524169632",
+        "libocrpc-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "5094dce91e728dccfe700e21cb42298e9bc0417d2e20eb524f24f0c36848eadb",
           "suites": [
             "questing"
           ]
         },
-        "libocrpc-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "dcca57d72fedf4a1f6bd828adf0491d65ccf238a6c8224e487514449839a0898",
+        "libocrpc-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "e572ca488b74f1a0bbc787858473a39d206aefe95584d39d21733d3676bcd0e1",
           "suites": [
             "trixie"
           ]
         },
-        "libocrpc-dev_1.4.25-1_amd64.deb": {
-          "sha256": "97f019231651b18b441c8bf6b91bfd1aeeeb542b841e309d22e4c2d3c7447b0f",
+        "libocrpc-dev_1.4.26-1_amd64.deb": {
+          "sha256": "2fe5c4ddec3673aac627a24ba655e6928ac04279d1d1b048ed02c6c91efb77c4",
           "suites": [
             "resolute"
           ]
         },
-        "libocrpc1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "a52a329179ff723581ebda4eba70092b6aa2bb77885a508763fdb567b4f2c348",
+        "libocrpc1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "d507c9baf3ccd2bd302fa8e24699f27c1ee6d08c4a6729cfcb2a21d136167290",
           "suites": [
             "plucky"
           ]
         },
-        "libocrpc1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "5047fde8adfd295573edde1a4d0991476e0180eb6901b93590712c282b141c6e",
+        "libocrpc1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "498ad9e53b81176e4c6a68be158c862ac1305732292d8e137e069e2772672cf5",
           "suites": [
             "questing"
           ]
         },
-        "libocrpc1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "35814d5f75053fc312af26c6c82ac610d1d667c61412c1c0394c0bbc10898423",
+        "libocrpc1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "da9c20647ded0647ef8706fad34a97f418d6198ebf65f6a60df3f57334149226",
           "suites": [
             "trixie"
           ]
         },
-        "libocrpc1_1.4.25-1_amd64.deb": {
-          "sha256": "7e7e64771f4f0858c959052246e8fec93f695cb4cb51d064ed8ab903e822dced",
+        "libocrpc1_1.4.26-1_amd64.deb": {
+          "sha256": "96cad51d461e92b092450d65e4893dce345275e8b5e047608ca420891b4234d4",
           "suites": [
             "resolute"
           ]
         },
-        "libocsqlite-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "4ed843b9713ae4c4cd39faf68e0365bb6c7c682da000f36543e4e080444bf1ec",
+        "libocsqlite-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "d5f42d5802b229b69dfc6689ba332df858c56f4bcb3a5552140c2738505429bd",
           "suites": [
             "plucky"
           ]
         },
-        "libocsqlite-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "d89ae3bff3fde33ac4df2cfd2ba9e5218a68cdac90a57be25424782a59121e2f",
+        "libocsqlite-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "08443577c667ada9909c24d613a694ce2d87719bebeb65ea6d374b358993f293",
           "suites": [
             "questing"
           ]
         },
-        "libocsqlite-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "c3f7d8fdc1b1d1cc602d4160265b3f4f40450b8cea6713b2db7a01d32c1452dc",
+        "libocsqlite-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "38222f74ed1b5000ceb62b67839da8edbb9e9e80ca61cf4300da3f97d970cab5",
           "suites": [
             "trixie"
           ]
         },
-        "libocsqlite-dev_1.4.25-1_amd64.deb": {
-          "sha256": "87bc5b059b67699e2f0b7e7d56dc30a24ff282c20142caf96863d507afe7c227",
+        "libocsqlite-dev_1.4.26-1_amd64.deb": {
+          "sha256": "8eb918bb3ac6268da7acfc363a61076a0f1ee9c590af82345d0b37787c50f6f2",
           "suites": [
             "resolute"
           ]
         },
-        "libocsqlite1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "127d609d844bf5c489b85d9528c2545112b7460095a070e56239e5d6171ff0eb",
+        "libocsqlite1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "bd119578fa1495f942203347ca0aedf39284412350e40bcdeea93de38449b04c",
           "suites": [
             "plucky"
           ]
         },
-        "libocsqlite1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "eb9138c299672f6746ab1a355f104976ec933222a668568694185f82b932fd66",
+        "libocsqlite1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "6f17f1c48d8309d2aec20f0b57a11f67fcd76f6f82878325b3c2aa6f33226c84",
           "suites": [
             "questing"
           ]
         },
-        "libocsqlite1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "dd69895e180fdb7dcc08c20820971be89cc0d1a074f519943a5a230efe6699e8",
+        "libocsqlite1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "cd8cacd889367b8acdbf7811dbffd7a33e1cb815d7076caa0abcc8dd0aca6ff2",
           "suites": [
             "trixie"
           ]
         },
-        "libocsqlite1_1.4.25-1_amd64.deb": {
-          "sha256": "80ba9c4d269c336264621d3c84d796fd0410be66e29890a022a4e0a47d32cf70",
+        "libocsqlite1_1.4.26-1_amd64.deb": {
+          "sha256": "42093a3b3d1c4e92151bf1db93d571ec9474c155ee0fb6bf32b01311c101b264",
           "suites": [
             "resolute"
           ]
         },
-        "liboctools-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "824eaf649a2fac46b9896478a2881085b2eee1d3e903a837b744e7428b75da68",
+        "liboctools-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "2b9e717781b07378bd6bca8441f6f89a5e6bd27df15af79b59419a272ae93680",
           "suites": [
             "plucky"
           ]
         },
-        "liboctools-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "5ff77e009b387e9e355f46fb898a2c4ae59ba10f28e4f2310928b1d168fbc709",
+        "liboctools-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "e650ac823f8790d51ba8803b041628b36823adb4053e096e62a70e87f3e19545",
           "suites": [
             "questing"
           ]
         },
-        "liboctools-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "67902f23e719d018a1ffce92fb55942d335d2111fc0f01a8d1e86058e4a784ee",
+        "liboctools-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "130563aa82514ebadeeadd0874a60c2d09676e6bbce08d07dd29686840deaa2a",
           "suites": [
             "trixie"
           ]
         },
-        "liboctools-dev_1.4.25-1_amd64.deb": {
-          "sha256": "5808fd4e7070464435ff8543f4bc7482ea0baf635fb6668396ab69fce7d76c5c",
+        "liboctools-dev_1.4.26-1_amd64.deb": {
+          "sha256": "d774552ecc9e86d5ba03f2efa84f436092a7c035b26a5721daa33773f7bcbee4",
           "suites": [
             "resolute"
           ]
         },
-        "liboctools1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "a3cc48cf0fceb3409f8023306cd15dd662dd478d4dee3558643c57676712f0ab",
+        "liboctools1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "0c9ed5bd183a2a0ddaf038de430a6f5705003164b2dad276ce547b04ee855418",
           "suites": [
             "plucky"
           ]
         },
-        "liboctools1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "4cc2c2f896853027ffec3fb55e1e2177084ed47d0b6fa20f9c11d753defa2ea6",
+        "liboctools1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "aa63405474f73b58c26b98264aa30636fcf3127fca434bd301dced717f49ccfa",
           "suites": [
             "questing"
           ]
         },
-        "liboctools1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "410a9784d389dd585f74b03a3b8a3a99b81c1a24a971c09cc06dee5782473029",
+        "liboctools1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "cd63afd25b96dcd74f955595828470d9e9e455407f19e1dbc0c3d1b23a56846e",
           "suites": [
             "trixie"
           ]
         },
-        "liboctools1_1.4.25-1_amd64.deb": {
-          "sha256": "7e5e1d36e96bbf1aaebe859597467d7bef4b2a9f15cdc3aa488c2e8a4aad4d4f",
+        "liboctools1_1.4.26-1_amd64.deb": {
+          "sha256": "39f04d0927a0b4e83deeca9329dbf09308d28f52dbd3af45cc5159f2aa289173",
           "suites": [
             "resolute"
           ]
         },
-        "libocvector2-1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "cced7f43c2c3d089d9c7344363ffa6831fa6d7f19f1fb5622cae9466a8f5eab8",
+        "libocvector2-1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "3bd2e02fcb5ab44e3199020fa2b465e74aad738f45c181e5c13158783b1b70e3",
           "suites": [
             "plucky"
           ]
         },
-        "libocvector2-1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "02e766211c4b16a3c159b29178c181166d1b95d97a1d37db5664b7c2b635bd6a",
+        "libocvector2-1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "8b08c8685476ecbf5c5e5ff43035627bccb302c4dc3487fd5d506bc76f3daedf",
           "suites": [
             "questing"
           ]
         },
-        "libocvector2-1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "37f71bf44aa72504bcb9abbb49ba00d67e268bae298a215cbb5d673dfc2dc21a",
+        "libocvector2-1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "c79b2c72ec60e23961e356270ce09c4e254e17ae1af4142df05745bd4c25243c",
           "suites": [
             "trixie"
           ]
         },
-        "libocvector2-1_1.4.25-1_amd64.deb": {
-          "sha256": "e5910effe1ebae29771ce72156b98f83369a60a16948b2831de6fd38d9ddbd04",
+        "libocvector2-1_1.4.26-1_amd64.deb": {
+          "sha256": "ed2c815cd08d066b9340adf72e0122e22bfd3cbbd081c1051c0ffeb338aac7ca",
           "suites": [
             "resolute"
           ]
         },
-        "libocvector2-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "8451d1eb3fb50f600b300395c44b16c49a0f76daacc13b06bb3bdfe47f37dc8c",
+        "libocvector2-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "71100954c3bc1843b60266bae642c906d58f59e30e58340ae7dea0e755feed11",
           "suites": [
             "plucky"
           ]
         },
-        "libocvector2-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "6aaa72076232222238cbbf0e98370a53488c239cfa748fd1d6a0758f77ef362d",
+        "libocvector2-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "0d33515b774235dc3637465e6c147263e863dc7266970daaad720516210fb1ec",
           "suites": [
             "questing"
           ]
         },
-        "libocvector2-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "552e93d085a6e928bade47a849e6052f58356c336b516c0276e9e66703638bf0",
+        "libocvector2-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "c389b3fd0cb39548d0ec1385677a4e36615af3259892bd2fdc799327b5e003c0",
           "suites": [
             "trixie"
           ]
         },
-        "libocvector2-dev_1.4.25-1_amd64.deb": {
-          "sha256": "862bd15979937b950a917efc27a83d6596c323d13a28163defb0a115ed484725",
+        "libocvector2-dev_1.4.26-1_amd64.deb": {
+          "sha256": "61fd1087185a57e1570054d237b533a1a9b4de0c9a145bd64ef2d45e2b63b5f5",
           "suites": [
             "resolute"
           ]
         },
-        "libocwebkit-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "d01760e2e47431c594de90b77ae18b8fab025b5b639ca097424f8b76093b4074",
+        "libocwebkit-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "1b5eac6139907fd9d45f3910cc2ef9d388b6548f0fb3bbbd9d8197695dcc2b88",
           "suites": [
             "plucky"
           ]
         },
-        "libocwebkit-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "a4a91b2d0e5cb39c8f161425b90c3cce6acb774dbe6104c9a392088ea4564d72",
+        "libocwebkit-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "7609f6a4185c3c85c67312f296b7be0c01c8dfbd2a1288750a71ef403803932b",
           "suites": [
             "questing"
           ]
         },
-        "libocwebkit-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "deb295b41d8a37590fd9b4ca93e1bbf0d878632ed2c63fcba296acc4c708c24c",
+        "libocwebkit-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "2399311e31604dd678fa8cd453ec163fb2994e8062dac52e6c73a93b12e243d3",
           "suites": [
             "trixie"
           ]
         },
-        "libocwebkit-dev_1.4.25-1_amd64.deb": {
-          "sha256": "8e9ee14774d5e937776cd7524abedf3ef193bfcdb00e47869f8be99ea2250592",
+        "libocwebkit-dev_1.4.26-1_amd64.deb": {
+          "sha256": "7c267c84c7ae9735b9feb12aedb2fcb27fc15b95089e920306bfca47703f7f72",
           "suites": [
             "resolute"
           ]
         },
-        "libocwebkit1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "17449d55b5759632a743dcababd52a927492a7fa8c7f1c6925e98b51c3af6efb",
+        "libocwebkit1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "d0f239535190fb61f7cb48b462f245502a6136c273b5538d67b84bfd6c0b4d72",
           "suites": [
             "plucky"
           ]
         },
-        "libocwebkit1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "61d81b647cd71d7ef2a584731f0dfe019cca8e89236130436122d46203cb307b",
+        "libocwebkit1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "c61a95c8d3bc1be62100c33f997b33a44e0ee30191daddcf32e1d02366e4bf61",
           "suites": [
             "questing"
           ]
         },
-        "libocwebkit1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "91630cd13b55b36884a908df6bc86d536c50c07671027b86f53070bf8bbd0677",
+        "libocwebkit1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "c7a8f5d5b0155db58a5c851734324b9d20439f6f83956ac2312d40b8db612f8e",
           "suites": [
             "trixie"
           ]
         },
-        "libocwebkit1_1.4.25-1_amd64.deb": {
-          "sha256": "112fa9c2b241f63c74dc82654f83fa6f11c9f95d45ed06bc59142a6e1321cd0c",
+        "libocwebkit1_1.4.26-1_amd64.deb": {
+          "sha256": "74cd8b9543426e40365f1f5288623f23f6c1fad1eaaef0fc040263315e7c610d",
           "suites": [
             "resolute"
           ]
         },
-        "libollamaweb-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "93adce8177f74d96343780d719a5624dbeb50371c761b02d892f6c801e692a44",
+        "libollamaweb-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "aa50d847901e8e0bd754bd90e00aeedde37a858b7d7d6cd65ac32bbb3e8cb4d1",
           "suites": [
             "plucky"
           ]
         },
-        "libollamaweb-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "5ea0084991f12f7a0a57935b74789bb318c17782da82aa5792081bbc87aa954f",
+        "libollamaweb-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "5c29909a6d47a493bd276d9e301d9824246615961b3e129e30f3111b42eb6ea2",
           "suites": [
             "questing"
           ]
         },
-        "libollamaweb-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "9fca977c59d7ea76b38be32ed4e3a79ecac7b82ef128728ad70b7a6a067b4078",
+        "libollamaweb-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "8b3d5c5b8d391a2bf54667958327941e2dde3f464813ff6dcc90e7ef16a12a0f",
           "suites": [
             "trixie"
           ]
         },
-        "libollamaweb-dev_1.4.25-1_amd64.deb": {
-          "sha256": "1cec1e3d3e81dbe2a9018da2e83e7666eca82d1cac5e60efe2f5cd1df388f781",
+        "libollamaweb-dev_1.4.26-1_amd64.deb": {
+          "sha256": "35b59a4f8dc923c7269194c18d90a7550c7c9dd09e1ff50f23503f3b9807a8b3",
           "suites": [
             "resolute"
           ]
         },
-        "libollamaweb1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "c1f7ba4e9fc9aa041da9a51e939aacee46e56cfd967add488acc0e1b40a11f31",
+        "libollamaweb1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "c0e298a7da6f46f593eeb839413f659c782462fe76561e243d6f125167f62d23",
           "suites": [
             "plucky"
           ]
         },
-        "libollamaweb1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "89b4c5a8a42e8db93b120d4c67af0ca88b734aa2714b24d46969b87410cc0ad4",
+        "libollamaweb1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "cbba547def20dff6d3ad144987ead1dc8c1b1a46909fec005a1792e2529f710f",
           "suites": [
             "questing"
           ]
         },
-        "libollamaweb1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "add1bced64473faae35ccde4df6e5c583140bad7069ead7a463f33a5c925a90a",
+        "libollamaweb1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "14a6ebfb21bad8ef085ec34b93f0594b4e8932a3c715bc7065c1e453f879b2bd",
           "suites": [
             "trixie"
           ]
         },
-        "libollamaweb1_1.4.25-1_amd64.deb": {
-          "sha256": "cbf106d384068009d8cd0ce980c2f4ae9e7415f3ceffd410e88b81c0a8389a3a",
+        "libollamaweb1_1.4.26-1_amd64.deb": {
+          "sha256": "74a68357944d3e6427bcf2b97d38bf01e13a426c9523fbc2f24402bbb677debb",
           "suites": [
             "resolute"
           ]
         },
-        "libollmchat-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "6bd5cc8af4c205d06a8b20836ea1165e6ada473f7d8ed920fba1d7e7f32e4c10",
+        "libollmchat-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "ee8b0e3afd7b26b57af015e357316b9b6853655eec076414dcf4e82bddd9805d",
           "suites": [
             "plucky"
           ]
         },
-        "libollmchat-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "33c2c32f3467f36556bb6e2cc28850a731b78d9aa8da7345be853f2d158209a1",
+        "libollmchat-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "9308dec1a584f53e6de1f5d08cc196ec3f1e1bea721510fe81b4e9fa9e14993d",
           "suites": [
             "questing"
           ]
         },
-        "libollmchat-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "0037676588442864a8343d6e3561d4d28a5bfe75aaa5bd6154d9f7587c9d44c7",
+        "libollmchat-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "247eb6aed2b37cf082282b121e8b9e9c3725c7fd13383c0e18cdaeae46ca8178",
           "suites": [
             "trixie"
           ]
         },
-        "libollmchat-dev_1.4.25-1_amd64.deb": {
-          "sha256": "2dd1324feca7e8068fd32b66be73fc8bbfb96c12363e4d749205d0ab989c1686",
+        "libollmchat-dev_1.4.26-1_amd64.deb": {
+          "sha256": "2444df8be8d2a5ae091e3a687a162adfd5e3f08087b7412ed86f9333db97a518",
           "suites": [
             "resolute"
           ]
         },
-        "libollmchat1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "a7627ff8d01e986cba011d5c1e91ece241ec01b2c0e8a7fa3d0fe61b8a925d61",
+        "libollmchat1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "acc8661769954d1f540cf2e5a8dbacb5568764359c5ee88694955a5be6ee4efa",
           "suites": [
             "plucky"
           ]
         },
-        "libollmchat1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "e8bb6f629daf53a63e0642d7103d1bbd43616d6c15955d245d1e1d6474790cd5",
+        "libollmchat1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "1e1efbf69bddc8bb9a3aedf8d370a3b8d2d8847998120dee656a214f98f841a7",
           "suites": [
             "questing"
           ]
         },
-        "libollmchat1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "dbfd5b1ed88a927c7d4db3fb4bd35835ce33009902c48a8ba07e52c2814b01d3",
+        "libollmchat1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "526d34226cb6e940ff7c24f2df04943ac090055ac96ec3f30f0f2dfd8f6c5fd4",
           "suites": [
             "trixie"
           ]
         },
-        "libollmchat1_1.4.25-1_amd64.deb": {
-          "sha256": "e609b3045e504773197f094a056cfef66c6ae9c7c7ce72a181e45cf291e347dd",
+        "libollmchat1_1.4.26-1_amd64.deb": {
+          "sha256": "22ce200c1bd3490c87237236c886b9d9a8d8072058b3dc08de79a8fe5482497b",
           "suites": [
             "resolute"
           ]
         },
-        "libollmchatgtk-dev_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "20343ae7435fe66e6106412daecfc12c33098d26884fde5c8007995bedcd2030",
+        "libollmchatgtk-dev_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "ec526bb959b96131ceb5bbd7ef936388cf0b877084521cfd209d7985787eb5eb",
           "suites": [
             "plucky"
           ]
         },
-        "libollmchatgtk-dev_1.4.25-1+questing_amd64.deb": {
-          "sha256": "46a20df21429e0ed6b9c0b6a0e8193dc7bbdf90ae06ab26be520cc3fda1823d1",
+        "libollmchatgtk-dev_1.4.26-1+questing_amd64.deb": {
+          "sha256": "800a54cdf959164f16248a4f1325608f456c42d1611ba65344e14820a93b8869",
           "suites": [
             "questing"
           ]
         },
-        "libollmchatgtk-dev_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "4dd2585359e7e1eed572b79fa26755a93041674e7557198fd6398ac83cd971cd",
+        "libollmchatgtk-dev_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "f6012eb6ff3c5d5f58cf3f58dbc57f65017ef0844e4d1c3c02e90846a63ef6e3",
           "suites": [
             "trixie"
           ]
         },
-        "libollmchatgtk-dev_1.4.25-1_amd64.deb": {
-          "sha256": "763eeb9dceefde5e2f947bac1fe7135ba3338ab2f7b6900e4eac21fe79ba65ff",
+        "libollmchatgtk-dev_1.4.26-1_amd64.deb": {
+          "sha256": "f4c38f48ecc44667339184149f2ceb2a961baf1fa0478096b9f3de3079891771",
           "suites": [
             "resolute"
           ]
         },
-        "libollmchatgtk1_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "c7efd092b9ea7b3cd0a023735c97c09cb4c1889788ef43766449c8d81b55d778",
+        "libollmchatgtk1_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "84ad98b4978048c04237acf9e9e623ab76fd0f13a73ac1f979dc9d7d41c77391",
           "suites": [
             "plucky"
           ]
         },
-        "libollmchatgtk1_1.4.25-1+questing_amd64.deb": {
-          "sha256": "297a6a2466e7c6848372cea221779113ca181b2b6007f1ac16aa3e61b90d0d7f",
+        "libollmchatgtk1_1.4.26-1+questing_amd64.deb": {
+          "sha256": "5d19528b37db3bb97f71f296aab10e5c6842d0301e3ee8561657f8e4deba47f0",
           "suites": [
             "questing"
           ]
         },
-        "libollmchatgtk1_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "56936540467e95da3bea599146ec8a2b861d362db07f5369f128361724f95478",
+        "libollmchatgtk1_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "2e838a5f0295528ecfa65b4a787cfb8027c33315f5f1ba980c40ca38af95bf78",
           "suites": [
             "trixie"
           ]
         },
-        "libollmchatgtk1_1.4.25-1_amd64.deb": {
-          "sha256": "695117dbff9f40d7574f28575d7e0cbdeec4d605cac959a9c420caeacdbef3cc",
+        "libollmchatgtk1_1.4.26-1_amd64.deb": {
+          "sha256": "5fa6d84d0529e5b636e63e8263478266e8db3bd2109182885dc562bf8f55a93e",
           "suites": [
             "resolute"
           ]
         },
-        "ollmchat-doc_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "9a91039fa04033b73d4f79294b59b2dccd46dbc90f752db4c9afea891e48092b",
+        "ollmchat-doc_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "c981f56acad17a4cba1ba451b2b233f01cdd916644d572ffe038a588e093f5d4",
           "suites": [
             "plucky"
           ]
         },
-        "ollmchat-doc_1.4.25-1+questing_amd64.deb": {
-          "sha256": "29ef1928efe121c1bb068d1679d23c82f38ee6cd418dea61cbb56d24e7bd7a26",
+        "ollmchat-doc_1.4.26-1+questing_amd64.deb": {
+          "sha256": "2d2ff0849a255877f45f6e4e685a4c05fd7ec78bdbfb69d2f448c1d20a76712e",
           "suites": [
             "questing"
           ]
         },
-        "ollmchat-doc_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "da186dcfdf7e3838f1ec8ede1936b52ef7d564cbd525d8c5c12ee7c39d37ba28",
+        "ollmchat-doc_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "0cbbdf485ecf75fcee60f86b24abf2235c34f39349ef4b49f7f48c42ee9d3797",
           "suites": [
             "trixie"
           ]
         },
-        "ollmchat-doc_1.4.25-1_amd64.deb": {
-          "sha256": "ca735fe45d02a0d770f3b2cebb8ab3faa20bb52525f48d66655ca2cd57edd242",
+        "ollmchat-doc_1.4.26-1_amd64.deb": {
+          "sha256": "bbf5839e73581e000474b222ca2cdf96dd694a3bc5f0e332d35da78bcba2e23d",
           "suites": [
             "resolute"
           ]
         },
-        "ollmchat-remote-only_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "059604d0aa488362bbd0c1845ce392c0688e2ed7131d0a8aae5d7edf9119a4c3",
+        "ollmchat-remote-only_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "16a3b423ed75208186624ead4e2af6e4e193cedd9a9bc3e37344a2b557b47731",
           "suites": [
             "plucky"
           ]
         },
-        "ollmchat-remote-only_1.4.25-1+questing_amd64.deb": {
-          "sha256": "fd79dbad0b6c63b0c0aad71fcfeaf240393d926aa17c554d301f84b082303865",
+        "ollmchat-remote-only_1.4.26-1+questing_amd64.deb": {
+          "sha256": "f163b723f344bd7a1380e845558164adbb6208823e20cb8d9cbc4e7a053f1130",
           "suites": [
             "questing"
           ]
         },
-        "ollmchat-remote-only_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "66d0328997216d5b92c00c871b08bb841a9253117bd417137835c8e6134bd71e",
+        "ollmchat-remote-only_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "a74b0ce8e71662073d13bc6fb22d0197a001aca68e2d5cd46fb44be43269efd0",
           "suites": [
             "trixie"
           ]
         },
-        "ollmchat-remote-only_1.4.25-1_amd64.deb": {
-          "sha256": "c91a0d93aeca522fabeba9a100174c99c1c64147ab3d234b1b56ac3680850c22",
+        "ollmchat-remote-only_1.4.26-1_amd64.deb": {
+          "sha256": "f14115d57edeb5d0ade04ba74d47b5aca9fe1729a0e7e87419b064565c10892b",
           "suites": [
             "resolute"
           ]
         },
-        "ollmchat-tools_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "d813802ccb710878248948be1bc2861b329f9c5e1237b10756a893b2d91ef914",
+        "ollmchat-tools_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "1916653d856fa80a8e62e16a8daa7a70a65607fd9c8d9ede9fcf7c042e82bfc5",
           "suites": [
             "plucky"
           ]
         },
-        "ollmchat-tools_1.4.25-1+questing_amd64.deb": {
-          "sha256": "09a25edf143e5662af5f648df13c5604d76e284cac74a3ad3dc8a89647d57622",
+        "ollmchat-tools_1.4.26-1+questing_amd64.deb": {
+          "sha256": "50271357dd15ac69bef9d65cd347610090b87203569650f5e78e627fc78e308a",
           "suites": [
             "questing"
           ]
         },
-        "ollmchat-tools_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "7f9de20c58def27d8eca231582750d2e83945daf32c88617b5d05d3488551f28",
+        "ollmchat-tools_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "e7a477cda9f394065b6e577925edef138de8127371310e537c10ec3a4d302fe8",
           "suites": [
             "trixie"
           ]
         },
-        "ollmchat-tools_1.4.25-1_amd64.deb": {
-          "sha256": "062a97a004ef065cf61c9e8746400265efc6a3bc2d0e6cd4969bd98ccf438f0e",
+        "ollmchat-tools_1.4.26-1_amd64.deb": {
+          "sha256": "920bdebcc931a9c36a96dfd055e15d46990420011a94d37a91738b3c58d108d0",
           "suites": [
             "resolute"
           ]
         },
-        "ollmchat_1.4.25-1+plucky_amd64.deb": {
-          "sha256": "2576cd996f0e6c88bb6c882d782ca0554514cd8703eb9107af07c2c92b41f7ad",
+        "ollmchat_1.4.26-1+plucky_amd64.deb": {
+          "sha256": "c14ccadd1d12086435d7a88e7268dd31b2628c06c5378f10e2a0183744901e0d",
           "suites": [
             "plucky"
           ]
         },
-        "ollmchat_1.4.25-1+questing_amd64.deb": {
-          "sha256": "dabf1a80a3795ff7d94802a206ead7a3b030a8e5994a1e79717183b5b19716dd",
+        "ollmchat_1.4.26-1+questing_amd64.deb": {
+          "sha256": "2b8b141c51bf75884e55f939c2cc1984da4955557ed9e1e300096ed04aceb935",
           "suites": [
             "questing"
           ]
         },
-        "ollmchat_1.4.25-1+trixie_amd64.deb": {
-          "sha256": "49ef5259209e39557b1b798a00bacf7161d9418de220f5a1dd5a72c04c6896eb",
+        "ollmchat_1.4.26-1+trixie_amd64.deb": {
+          "sha256": "84095a13262422d7d9f00ad97676ea0f6f27b64af3dfb3519f8d89ea5ada381b",
           "suites": [
             "trixie"
           ]
         },
-        "ollmchat_1.4.25-1_amd64.deb": {
-          "sha256": "7dce63198eb4fe1d065cae75fbc6a931398dc30de86091969c6ae82027cc8e2c",
+        "ollmchat_1.4.26-1_amd64.deb": {
+          "sha256": "3fc6c103d9c8dd8c0377e7a0eedf13a7fec8064a0c0f34d155ba3b29e9eb9aab",
           "suites": [
             "resolute"
           ]
@@ -1348,465 +1348,465 @@
   },
   "rpms": {
     "OLLMchat": {
-      "tag": "v1.4.25-packages",
+      "tag": "v1.4.26-packages",
       "packages": {
-        "libocbwrap-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "41111d85306ee0d2cee90c5a36ecd82feb4b5654bc2806946f11d110acfc23f1",
+        "libocbwrap-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "43d5a780bbd325d9d3532c8ebe60a77da6758dc9bf437e937b9bb06cac16d32d",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocbwrap-1.4.25-1.x86_64.rpm": {
-          "sha256": "6c3f8dc9c7858935be9f945d9968a0a35ddeed201fa3235e9be6cca890b1f6e0",
+        "libocbwrap-1.4.26-1.x86_64.rpm": {
+          "sha256": "7330e4b77dd31e707fe568fb932e3fd8775234ac4575b2e2804b56c93d59dce6",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocbwrap-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "ed33b9b4f18127c6ccdc6ea882b2affc3a960dcf77e58df56cf0d8702a89f17d",
+        "libocbwrap-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "fc492b8edc6fe9e7e1017f7d7b359d5fa9b9851627f34e3005d81ed0db2cf7da",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocbwrap-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "c985225169a1286061a7cdd778bcb38f063f1816a9625d17c9c3163fb418ba84",
+        "libocbwrap-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "7a96e8b1d85990d1b49694af013b84cb3f0325e2d15a8d0b3b32bea7a877c91e",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "liboccoder-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "fa04cc3a4d596b4b26c3dce91363ed3db9bfa9bc8a45fbe35091f3cfa4d3fac1",
+        "liboccoder-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "aca5859134ee3ce9bb84c906d46f279f5b17c7b298494c9a168b86cfb92a6d86",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "liboccoder-1.4.25-1.x86_64.rpm": {
-          "sha256": "36b814d2d7d62f95ea7cac7d180ce74f8c28fa6b5cd035c3f8b4de700ec4e1d7",
+        "liboccoder-1.4.26-1.x86_64.rpm": {
+          "sha256": "34dafb48cd07ee019743898fa7626258541df78c130fefcec0a78836b87e45e1",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "liboccoder-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "04e52139698f6cbf4fbbe500a10d7b148e8f328468de1a58660b04b594f87738",
+        "liboccoder-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "1accea47c95e5c47910b7fe7ad2318d80f5fad2cb9666eb80b98aae7838fae77",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "liboccoder-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "51240b987c45a83d6688448f060b26956d57f29b7243786a5bb306607c69ec09",
+        "liboccoder-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "62f661d3cefe1aa3b66576540e0ac485a87166fdbc27c77fe799c8b575ef2179",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocfiles-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "144b08e4d8766f2bbb0fc6e0c84372fffc358424a2b3153611ebf4f23f51d1de",
+        "libocfiles-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "61594fe4a60aad193f9b6b3987c38f175abafbf3abb278f424036e332a4a17bc",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocfiles-1.4.25-1.x86_64.rpm": {
-          "sha256": "38588242c6b9538f4668791cf7073ad08f773e4fa46ea512ca4381ad6cb4dce2",
+        "libocfiles-1.4.26-1.x86_64.rpm": {
+          "sha256": "c6fee73f0e5cbb9f927d72511e6e80a818ae731e07f6798c2e2668fb8a9f9cfe",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocfiles-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "9191dfb8b76cf8103a0a956fa1ef0653b908c8d34d6e5e3d4aa8f5958ed3e76c",
+        "libocfiles-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "5375c9aa9003ef78d011abf8bb032692210d52638d5a5d8477f1d380d957b977",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocfiles-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "4eb108a467869bb8dcf82755c95abe98af0c2ce4a5efa72939c5183094f65e37",
+        "libocfiles-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "f4741ff1fca00eb92a79d468578b34a69e0b910210bee4130b723e91efece9f1",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libochf-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "ef08ad33199f6700f31bce7384f664c6bb05702e9bf1ed4e76c15b0254a0ea93",
+        "libochf-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "85c9df0722e1f650985668749d8885e65a69d8ca58ee14df369ad4f8b6eb5993",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libochf-1.4.25-1.x86_64.rpm": {
-          "sha256": "01449e46ce167023e8d2152fdc3b224c872a260b46f63f830d08828ff06f2ba3",
+        "libochf-1.4.26-1.x86_64.rpm": {
+          "sha256": "8e2ced4908a67fead5bb81e41cd29b18584029e75f1a683f4d3f37925b240b79",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libochf-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "7280db755bc470e24b9f4c201d98b07d18dff497b58e98a288b1ee68defb0dc1",
+        "libochf-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "3b46b513a31720d955f0bd20cd407723293ed787cda41a5f7004106fa111be45",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libochf-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "070a456ac53a1ef1a53f55beb1427cf72d7da44cf808e93292005e4378298983",
+        "libochf-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "ac168c85e7ad569cd0717dd326cfa853f76e5d5d956bb54b0d6dcb354fd2de7f",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmarkdown-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "c812c340eb1ebdc457c1fe279686c190bfcc6a6bb7059a5fb4879e625371c664",
+        "libocmarkdown-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "781fe2b25bf711ccb15d10721249d4a24d44610efbb08b487c2dc6ee348022d8",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmarkdown-1.4.25-1.x86_64.rpm": {
-          "sha256": "5cca7805977beef2e472004bf429f5b9a3ac4d6eb89f091fb1ec92ddcdeff05b",
+        "libocmarkdown-1.4.26-1.x86_64.rpm": {
+          "sha256": "51e50f0dcd2e13ed16111ca8c74dcd564b6045198bd692ee60d2fdc3b08eda49",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmarkdown-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "ae44e504e54d39c547c3b94b086c2991add5e872069d95a239b02bcfcfd6054d",
+        "libocmarkdown-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "6c9f1b04eb955e2ebdcaa9bc141fa35370fd7bbfcab34397b1e0174ba855dc96",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmarkdown-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "f552a78b4c74c5cfb33fb954d2c81af7e0182fe4bc84af12f11c97c244be3218",
+        "libocmarkdown-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "fd21349cc36cbd990c68624ca3a0133f6a27deb1fc130e27eb09d18ed4bb5959",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmarkdowngtk-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "19a78677583e247b1b883ce789f25dc617b943eabdc9996d8b70dbeaa5eb481b",
+        "libocmarkdowngtk-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "dca8ba51f6532fe1a361af0c2fc4e37d119b492623c66b06a3b741a0581cec25",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmarkdowngtk-1.4.25-1.x86_64.rpm": {
-          "sha256": "6abbb3a05a23ae840614c1e430be23a8e4931cb803f5f40b750800efd81f1ca0",
+        "libocmarkdowngtk-1.4.26-1.x86_64.rpm": {
+          "sha256": "63ea53e9ae66889071bfadb78b7f6b758c58247a01056ce86f87e5a93895bded",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmarkdowngtk-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "7d7bdcfe7d38fad7cf13c4866942646a169ffbaef070152c2d429d5f3953413e",
+        "libocmarkdowngtk-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "ee3261230e48bf5d54016d6fecf0758774c284f4dae788ebefe19628d1c3e0aa",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmarkdowngtk-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "69a99d8fd0f8f56e8ff7de2bbff5501ceb0d002109828a4cf0875febed16e13c",
+        "libocmarkdowngtk-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "166835817fad84abd7e2c80d9ca58d54ff611da3fae29c59a5278e1ba09bfe45",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmcp-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "6c2c5de3fe4eb3b0db28468f19ef891392f230e5d35318f0ba4b4122171385da",
+        "libocmcp-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "0d761d8aee6cd023d8fcbfb5123173715ac19a62ce059caea1db9c08327efccb",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmcp-1.4.25-1.x86_64.rpm": {
-          "sha256": "0b7d58fd81420c129b8e13447f485ee656462a99b1d86a7482ec468d707a7c8f",
+        "libocmcp-1.4.26-1.x86_64.rpm": {
+          "sha256": "884bcb14915e582b1f701c5030bd69fbbf9653facaed71a6c529986deb86a05e",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocmcp-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "c5976749cf3c0d944b36984a0a2919ad7f453eee38e35207dd3aca47aced3def",
+        "libocmcp-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "c457e7b4412172a7f9aa87b01db9e8babc956110b92eeb12c5cfc3e3c88f785f",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocmcp-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "80c14b4de0a4aadf4af1a07523e933b7eedcc49cc77c31de55114606996583ae",
+        "libocmcp-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "462ad352c468f313714096fd3abb3d77ea16fbee821874716b5ec52ba027d7f2",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocrpc-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "d23648596451b4467d02596e0cecf92d37f541c936b83da5f6aee1b16146783c",
+        "libocrpc-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "f49ae77fa1bbc7b3d5eb637cb44aec2923b0b7634283d2137ddd770f52c5c00f",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocrpc-1.4.25-1.x86_64.rpm": {
-          "sha256": "220cc17789131de93f4c2eb807fec2be94f5df1f4c186e2b857f62872b9f275a",
+        "libocrpc-1.4.26-1.x86_64.rpm": {
+          "sha256": "dfdb55821d2d3d1d3d80fa5a49c01264c6e3fae2ee4538ac38a9d6d7c9546ed6",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocrpc-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "9eccb0dbe8e08559e49136b5501cd774c3b7fc319d80525b81c1bf82f174970f",
+        "libocrpc-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "86dcb88ea115cde883bd3ea4b651e669a8391ca9e75386da4656e42860146dcd",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocrpc-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "7acca9f8e4033494d0ab22245491bbc9d1d3ad18787ef884731dda8e9c4cec89",
+        "libocrpc-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "95d54d11b7039ed6add215d45a698f52f77d678c9e9c26cc2344f12afcf44a5b",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocsqlite-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "c25bbb7317365efbad870e746995843b2aed11cfd884537df15aa811a4bac7bf",
+        "libocsqlite-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "b05e915ad1e595c1e42401eef084947fb12f8339678d80ac114ffb14f9e88bd6",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocsqlite-1.4.25-1.x86_64.rpm": {
-          "sha256": "f2174ea1fd9b159428bc2291576a55c5db081a59c9c92eb71c86b68c803e4749",
+        "libocsqlite-1.4.26-1.x86_64.rpm": {
+          "sha256": "31de45036c32c8c6c801776241d51183362377320e8c9984186ee1392f2a4df1",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocsqlite-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "8d8358fdba1de61a6c215bca10f1b0f7591096ac43566dbe4a7df81745f8b8f8",
+        "libocsqlite-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "4354b9c75ab2863f56e828095e0bc90383a26e29b910c3a8517c198f4ee679e4",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocsqlite-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "0345f7c72f3c305a0ba495489a76e0de53e857f4a273f324b3bdfef535492f4b",
+        "libocsqlite-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "18db52e147e888e1c732e9c02a1147ea214eb1357c44bdbe81c58ef363c45b23",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "liboctools-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "1aaf0603ddc06a92c4af527832ab5204f82b7d47bf4bb972c7504d1f6327ce4a",
+        "liboctools-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "3e0bf2b4f941997fcd8dd6ab2509227884cb1a4eaf1991766c3ec4cba5b01e21",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "liboctools-1.4.25-1.x86_64.rpm": {
-          "sha256": "34e2421e59c321a715b738d72e11373fe9da3431afdf0e19c12bb6395e121f2c",
+        "liboctools-1.4.26-1.x86_64.rpm": {
+          "sha256": "1934260d47f8eab28cb45080f9d3cc92ec031e3baaf2f3ea005fda1e3f104f37",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "liboctools-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "980b693da7fb14274208a1dfdb7a0c0b835856a06bfadf703bd493c11cd2a557",
+        "liboctools-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "0a0416e93c3208a622036314568112f4fb0dfc544c482c63cd8e6faf6abffe66",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "liboctools-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "521a6a534fffb0377c5e05bc93c8b9d20ad75daa60a26d69b57534771e5baeab",
+        "liboctools-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "3c664fc51e97b11ca33c66cb850639568645a45db3b50f2ed90a623974dcba66",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocvector2-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "e27785513b5450c2c2ce598f9ed42501494817d70682e48b020b6e6d965ee658",
+        "libocvector2-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "71a5f2fb22e7117ff71a02d4d3ec37875505765f2b24226b09f917444980acda",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocvector2-1.4.25-1.x86_64.rpm": {
-          "sha256": "41a89a9948b2a350a3a2f0fa64ec783f154032987e7e01dcd3771c9e9dd317c8",
+        "libocvector2-1.4.26-1.x86_64.rpm": {
+          "sha256": "ba510e17348a96d7cd3cb9ea8b113adb29895593ded3e3c529ed0e337de71233",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocvector2-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "5f58b8ba0dd1e3b6bf9c4e75ec3543290d69eb489758f19eb3e259c52e74638a",
+        "libocvector2-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "12b08c28b2a09872e0439e479ffb7a06696b330941818056729d97eeacf39b7a",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocvector2-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "fe1ad4909de94546311f96b02bdb9de074bb1172fe88a5f872afbd7e4c59f073",
+        "libocvector2-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "6abd7f348b616b877cd2004a61543f7834b474daf7fa760c908ce52a92d2c2f3",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocwebkit-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "49bb72baef774cc343330bc3595dc4358bbcf96fe3b186fcfae8adab2be816f6",
+        "libocwebkit-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "25713ab01d5052cc339b00ee4434aec4b8eb729354377270d15e78f7ecfd5d5f",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocwebkit-1.4.25-1.x86_64.rpm": {
-          "sha256": "946eb45f15aba4795bc23a9e8139744cc8ddfea396ae262975dcbe74b7dda7b3",
+        "libocwebkit-1.4.26-1.x86_64.rpm": {
+          "sha256": "e2ddc5d932629c6ab50765f491c4669288957ffa0404055883b742c2a69ff22e",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libocwebkit-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "cf10d35b61b25e58ccb683bde60545ca741e1df9e990fca46247f7c1fe58f596",
+        "libocwebkit-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "a9a82995439a09ad4a964e68b0d1f358c3f7bab0eb83427e0d78bd1b1b743fbd",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libocwebkit-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "c1e6b7e6288a2c289b48ccc615238d7059caf7aaf6f65a008d5aaf050e57611f",
+        "libocwebkit-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "07035af8eb04845f97c34bdf7f86d507868a3078b997601951444dbd16685e17",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollamaweb-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "a25dfd44ccfca9c4dfbe0ce282521a1c57f8debc9413a1075e0493562188112f",
+        "libollamaweb-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "964c2d553ac911a85fd6925a5e6e602cfa0ec64701eadb65e7e0f52ffc47648a",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollamaweb-1.4.25-1.x86_64.rpm": {
-          "sha256": "c0c1ef71926a49cc5b4793b157822ef5a9960a313cbbf807f722cbd365be204b",
+        "libollamaweb-1.4.26-1.x86_64.rpm": {
+          "sha256": "52f565dd4c8e95b3ed5bea047907d614949127f29cb30f8c0020c862792ac6c4",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollamaweb-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "e2bac9a84d96c419acb5030557c0d7638ecc18e529096f93e49552dd91685455",
+        "libollamaweb-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "834f0075ab4fb88b18f35e9b88446786ab20a6106c332313c73489a506d1d339",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollamaweb-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "9b0b5b47bd9eb74e3b9310c7d7fe6c04f95dec7c093ece3c2eec82e76b014999",
+        "libollamaweb-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "d02e01ca7c8aeba10c2841e260c1214196d9925f04c3c2a3fe10b0b171d2ff54",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollmchat-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "e153d27a2bcddd71b34ca04b807ab465d9839367e0045a7500c354637bf6881b",
+        "libollmchat-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "117b0cb8cb5aabca3f5a246df75d4258fae281c36100f59b82b6b75c9106e3c5",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollmchat-1.4.25-1.x86_64.rpm": {
-          "sha256": "63d88c8a8048128078a095b8e91920023c484dd5328887afc3fda243925ddad9",
+        "libollmchat-1.4.26-1.x86_64.rpm": {
+          "sha256": "fcea963e26852d2daf310675fc865608595706b8bd0eeef04a508c88ff4f8b33",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollmchat-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "7982c233906c7f5a6763046dd44ae56bb7cc09a266853851e074885dd839fb00",
+        "libollmchat-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "07adae4390e8f66cb8bd2fe1ac1555d0fbbe5c9b8900db9badf9217cb66e728b",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollmchat-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "53a2b8090fb1f14b912556463a3dc5a7218aa27c16a0f9c3468e3e82a2601b78",
+        "libollmchat-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "d505a170c940854424df172ef605fc64f15c85383f43fd351a0a16df16ad841b",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollmchatgtk-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "5932e8d7c1ba1206bdc4ef1b5e8b0d89b53b21793edbcd0b83143b5455d0ae8d",
+        "libollmchatgtk-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "632f0c40e2a30b90e25aa0fc1a0450c1c8fcf77931e7a880999d03145edda981",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollmchatgtk-1.4.25-1.x86_64.rpm": {
-          "sha256": "239a46c82dff72a0d5b49c21ed2dad7e2b7079a5757fdf9e732fef35f3a5514e",
+        "libollmchatgtk-1.4.26-1.x86_64.rpm": {
+          "sha256": "b7b9fedfab694a03207001f43cab31e96dfca2ec144dfca3424edb61010dd048",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "libollmchatgtk-devel-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "260bc0c1f6aa059547254d1f3639cccacd938faec3f5f74556e81a9c31370e2e",
+        "libollmchatgtk-devel-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "bb57d164f396703355e96cba8a5b729ffc20fa2d9835c24bc4915118c51c8a80",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "libollmchatgtk-devel-1.4.25-1.x86_64.rpm": {
-          "sha256": "b08f57c4a9375e51c8783a88b917a7a2d1d2d480e68d6b25cf29bacd60735c0d",
+        "libollmchatgtk-devel-1.4.26-1.x86_64.rpm": {
+          "sha256": "10ef15594a7b272a7d61bbb7233f9fe91e1685694212d0f5fcc5d662692d34fe",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "ollmchat-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "ee1114f837ff625c955123f5c15b345c2a288979f32a92a09ad1dd80775256ce",
+        "ollmchat-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "a061b4a1757fd238b1843c25f51ed8d64807b44da4fa09d795c110566a90e56a",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "ollmchat-1.4.25-1.x86_64.rpm": {
-          "sha256": "9caae7585de56815135f944da736a4da072784ea67b50b5b0584f1105946ce17",
+        "ollmchat-1.4.26-1.x86_64.rpm": {
+          "sha256": "43baa5719b2355150193e7612f29e0bcd453c9bbc728d81912f69dfb753d6b52",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "ollmchat-doc-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "f6bbd4d76963cef00962ded2f8fa45d75687d3a88b82e466c364cf823228d2df",
+        "ollmchat-doc-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "04d86097eb934fffc29bda9243434f6076dbfcfcfed9cf91db469ae3cf063897",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "ollmchat-doc-1.4.25-1.x86_64.rpm": {
-          "sha256": "7a563b8239fa750ab1f8ae01ca8d79019ae07b0770b85185dff70768e71a5b02",
+        "ollmchat-doc-1.4.26-1.x86_64.rpm": {
+          "sha256": "1566d5636ef31216ccba1855619ed452e007a4940f006a2c97dd5f48601aba0a",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"
           ]
         },
-        "ollmchat-tools-1.4.25-1.fc44.x86_64.rpm": {
-          "sha256": "2863392d1bc6b794da04a3d34de74c27e6664515c61afdb2f0cb0498f655333d",
+        "ollmchat-tools-1.4.26-1.fc44.x86_64.rpm": {
+          "sha256": "00cdd0be620592a9725fdbd102b057db0af8aee412d33ec3caeed47d0ae8c8b7",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "ollmchat-tools-1.4.25-1.x86_64.rpm": {
-          "sha256": "7813ebdc7acf2b4b65b51cdee1bfa69e675a722920272c993db3df5628c5f726",
+        "ollmchat-tools-1.4.26-1.x86_64.rpm": {
+          "sha256": "26916f2ba4f25c01da8a94126b79c6e2461f33f750a2f40ae1321b82087acf9f",
           "arch": "x86_64",
           "opensuse": [
             "tumbleweed"

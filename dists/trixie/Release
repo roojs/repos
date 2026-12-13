@@ -1,19 +1,19 @@
 Origin: roojs
 Label: roojs
 Codename: trixie
-Date: Sun, 13 Dec 2026 02:57:20 UTC
+Date: Sun, 13 Dec 2026 12:48:37 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- 5f0ea24226dc92ca13e3561f80e9b925 76957 main/binary-amd64/Packages
- 40da85f7334e3c69dafb4ed7178ba560 16629 main/binary-amd64/Packages.gz
+ 706bef164bcc27a94c6e0d57d605e361 76960 main/binary-amd64/Packages
+ 02539581b24ab3d08f64dd2a38ad4352 16638 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 8949d8d519159338c0ed306cd36e89584f04c056 76957 main/binary-amd64/Packages
- abbef993a825c00e6ac032c5e870c90a2c70dff2 16629 main/binary-amd64/Packages.gz
+ 46eb7ea6e74f5aac72ad286a09338575aafb82b7 76960 main/binary-amd64/Packages
+ d8f4c408a3ba1574489b1761d6f8cf4c786fbbb6 16638 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- 2145d6422b375152a405add491c39e92503641fdf048b536e84ac8169afb4bb8 76957 main/binary-amd64/Packages
- f17dbe1683518331cf4a48707f39a013e4dc296b86ed267daa2720a381e1ab62 16629 main/binary-amd64/Packages.gz
+ 079424b909d809617f87e6555aec799b821b63c577aaa2b6050679380cbebc44 76960 main/binary-amd64/Packages
+ 6699e81a6ab96ee940985e2c86222ee143741b535f18fb518900642d125b67de 16638 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
