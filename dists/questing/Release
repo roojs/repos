@@ -1,19 +1,19 @@
 Origin: roojs
 Label: roojs
 Codename: questing
-Date: Wed, 16 Dec 2026 01:53:45 UTC
+Date: Wed, 16 Dec 2026 11:03:15 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- 5e1458d2ed05c9c6798d0875acd8845c 77476 main/binary-amd64/Packages
- a0b22822580cd6e12dc6ceb971eea864 16665 main/binary-amd64/Packages.gz
+ 9f3256952d9240d52dccc35742e2a95a 77476 main/binary-amd64/Packages
+ e553cc50a19839f0aaa33eb5f9e4d221 16669 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 7232ac44e70a99cd08ad827342fb028f35d1824c 77476 main/binary-amd64/Packages
- e96e6c2eab6de53771ed4a4460ac30ae00e11182 16665 main/binary-amd64/Packages.gz
+ ff0c60242ef47948a69fcd495fff50277a1eed22 77476 main/binary-amd64/Packages
+ a33575c62b33051e9faa763307c9006885fd174d 16669 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- f820c7a07bb2da27a668749ab877c0a614857fcea2a5a15ed2163f38d421eaff 77476 main/binary-amd64/Packages
- 218c2662788d1f23865a28c54456fde54d295351f8defed371e04f4db0d05b41 16665 main/binary-amd64/Packages.gz
+ 077866ca93832acdec4573f8eedb41199a26c01be1e5ce9b8516d63243b6ae8e 77476 main/binary-amd64/Packages
+ 85adbd283920180c91d23c6f6322cc63516f5199cf8b35caec0fd7d29d7f3fe3 16669 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
