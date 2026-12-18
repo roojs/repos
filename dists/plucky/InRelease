@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: plucky
-Date: Thu, 17 Dec 2026 12:22:29 UTC
+Date: Fri, 18 Dec 2026 11:57:58 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
@@ -22,8 +22,8 @@ SHA256:
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCayPUBQAKCRADhhQ8Yzk0
-cNKnAP9d0ZwNnfhajDxVhvmi6cPd7HmBjqlU7Ez2mZ8cPLKSDwEAp8TYFdXADJBi
-ZGc0Woo945oNPLwVPBbO63ugFX/j0wk=
-=UtLb
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCayUfxwAKCRADhhQ8Yzk0
+cBFdAQDf5HznjO+0O7gGIId9MOLIMNxvMRnFRY5sP66z0GIXkQEA+Q+kPZxZpff8
+SoL7/Buv1Qzaqf/Z94G3rq1gozeazgk=
+=Q+m+
 -----END PGP SIGNATURE-----
