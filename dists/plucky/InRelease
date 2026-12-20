@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: plucky
-Date: Sat, 19 Dec 2026 11:28:38 UTC
+Date: Sun, 20 Dec 2026 02:12:50 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- fc5258dadb735af31e38f4ba1cde7c3b 77171 main/binary-amd64/Packages
- b0d6f960dd53e86078528e6855a5313f 16668 main/binary-amd64/Packages.gz
+ 67116b71ef085800e187df88944c6b33 77173 main/binary-amd64/Packages
+ d3d013a1c2f63f1b5f4271401bfe0b44 16658 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 6cc15ec2d55af5d3eeb3b4334fbbbeaf9240e4f8 77171 main/binary-amd64/Packages
- 674c7e9f34020589645a16dd30b07c6b6e690845 16668 main/binary-amd64/Packages.gz
+ a94d09cba8623a0c315ddb2c8b4c8e04642febce 77173 main/binary-amd64/Packages
+ 6ed8775cd4d6bbb65714df2f58a7e35d067f0c56 16658 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- b21d308067af46e1a6fc9c2a717ecf26f0b5fbeac0ae9055f3b9d3e3436a9b5c 77171 main/binary-amd64/Packages
- ab1445ec0a0e2aa9118d10021e4eaa9a135ccdedb91f8abac1957bd5a1034e36 16668 main/binary-amd64/Packages.gz
+ 319422227e5a77e36427281280f8f4c5083e3f4a368630b04bdc0793d23222d7 77173 main/binary-amd64/Packages
+ 4087ea0a7e1dfc92ded17b38d2dc9880778c9bb43903180830f2d1e1f9d38445 16658 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCayZqZgAKCRADhhQ8Yzk0
-cDZUAQCW/BxvGYI6lJdyZHwn9Srv4ZzgQ2F14sRoYoTYZ6e5BQEA24J4KE1b22r5
-dh9kb/yMyx8imukBUXgTaLANbKMf1Ag=
-=v6Go
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCayc5ogAKCRADhhQ8Yzk0
+cKJUAP4pFiqB9VEKsdS7evxmb+6OO3TAlniBAxwN6EAXav/7FAEA4+E6LE8nIhqO
+ZCdTrn6xuGXzpphQBq4WyjE0mVPdqwQ=
+=TuQ+
 -----END PGP SIGNATURE-----
