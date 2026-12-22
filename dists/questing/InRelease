@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: questing
-Date: Mon, 21 Dec 2026 14:11:44 UTC
+Date: Tue, 22 Dec 2026 13:28:15 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
@@ -22,8 +22,8 @@ SHA256:
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCaykzoAAKCRADhhQ8Yzk0
-cEgJAPwPHQUVKQYJSR1dnU+ZDqAb8AffQNhyhjh982d5IPy+rAD+OMkF0joI93XU
-Bz6O2WNx00Uehq5/vWT+QM5yFHOeowE=
-=TPG6
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCayp68AAKCRADhhQ8Yzk0
+cAo9AQCdb2RGQIPMRaF1G0o7v3X/63CN+avRgJA4rxk+YhLtaQD/RPK5Y3H9+Uct
+DexRtpa3v4YPV7N2c/ZymiEARY+sBw8=
+=vNUP
 -----END PGP SIGNATURE-----
