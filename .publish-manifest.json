@@ -976,7 +976,7 @@
       }
     },
     "webkitgtk-automation": {
-      "tag": "webkit2gtk-2.50.4-0ubuntu0.25.04.1-webdriver6;webkit2gtk-2.52.3-0ubuntu0.25.10.1-webdriver5;webkit2gtk-2.52.6-0ubuntu0.26.04.2-webdriver7;webkit2gtk-2.54.3-1-deb13u1-webdriver2",
+      "tag": "webkit2gtk-2.50.4-0ubuntu0.25.04.1-webdriver6;webkit2gtk-2.52.3-0ubuntu0.25.10.1-webdriver5;webkit2gtk-2.52.6-0ubuntu0.26.04.2-webdriver7;webkit2gtk-2.54.5-1-deb13u1-webdriver3",
       "packages": {
         "libwebkitgtk-6.0-webdriver-dev_2.50.4-0ubuntu0.25.04.1+webdriver6_amd64.deb": {
           "sha256": "7004fd11bf2b810aa3609dea6806bfc20ee1ccc1164cc43c37b59d380735941b",
@@ -1014,14 +1014,14 @@
             "resolute"
           ]
         },
-        "libwebkitgtk-6.0-webdriver-dev_2.54.3-1.deb13u1+webdriver2_amd64.deb": {
-          "sha256": "d7257fba013342f88358a3959f079c8847b2e93341e0667952a38cf0346130c5",
+        "libwebkitgtk-6.0-webdriver-dev_2.54.5-1.deb13u1+webdriver3_amd64.deb": {
+          "sha256": "9eae83762309d36a388135447fe396ae1b39dbfd989714fb6a620c08e084e4cf",
           "suites": [
             "trixie"
           ]
         },
-        "libwebkitgtk-6.0-webdriver4_2.54.3-1.deb13u1+webdriver2_amd64.deb": {
-          "sha256": "8c1ea93e7b9758dc16d7369db80a7e3e2dedb584678b0e008d780ac6e1fd2745",
+        "libwebkitgtk-6.0-webdriver4_2.54.5-1.deb13u1+webdriver3_amd64.deb": {
+          "sha256": "03d10caf711112b6b14a9efb6431a5bbce81ff6cdae694036f0825d3efa3c47c",
           "suites": [
             "trixie"
           ]
