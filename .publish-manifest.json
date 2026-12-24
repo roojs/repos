@@ -1294,10 +1294,10 @@
       }
     },
     "argusrm": {
-      "tag": "v0.1.160",
+      "tag": "v0.1.161",
       "packages": {
-        "argusrm-agent_0.1.160-1_amd64.deb": {
-          "sha256": "a72756c1e7d109b107324113898fc729db8fd615b3ba26e52011a41a0ff6f3b7",
+        "argusrm-agent_0.1.161-1_amd64.deb": {
+          "sha256": "67d3b04ec230e84f626f7dcd7ac10722b528a90e6697afe13985e39093426604",
           "suites": [
             "trixie",
             "plucky",
@@ -1305,8 +1305,8 @@
             "resolute"
           ]
         },
-        "argusrm-controller_0.1.160-1_amd64.deb": {
-          "sha256": "80e5d8cf5bd3cb7da0be2fbd49bdc9e810afe383785426c0aac4ad7cfaaf1e00",
+        "argusrm-controller_0.1.161-1_amd64.deb": {
+          "sha256": "a6e84e92001fe121300c6693445230f8352be8179efdee9fee68536a452a58e8",
           "suites": [
             "trixie",
             "plucky",
@@ -1314,8 +1314,8 @@
             "resolute"
           ]
         },
-        "argusrm-server_0.1.160-1_amd64.deb": {
-          "sha256": "3bd5ab481e456e3d1ff797a78e09998870418ee570b8e64acf7407f1f1cfc334",
+        "argusrm-server_0.1.161-1_amd64.deb": {
+          "sha256": "e481bdbaf7a6d7a0c88a31a67043a520812a86838b7905fb4e1c2c53e3726521",
           "suites": [
             "trixie",
             "plucky",
@@ -2046,31 +2046,31 @@
       }
     },
     "argusrm": {
-      "tag": "v0.1.160",
+      "tag": "v0.1.161",
       "packages": {
-        "argusrm-agent-0.1.160-1.fc44.x86_64.rpm": {
-          "sha256": "de4387d083a424a3f6ec9e744f96436bc7ce6c9ae074963864bf7846f859df15",
+        "argusrm-agent-0.1.161-1.fc44.x86_64.rpm": {
+          "sha256": "651e71a354776ad69dd1a7fa0672971d4f3d5b487e4f7505b385353ea707ee38",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-agent-gtk-0.1.160-1.fc44.x86_64.rpm": {
-          "sha256": "a403ec68464f8050a283b5db8f5595ee7d9afd39f55868029fd559d600e9edfa",
+        "argusrm-agent-gtk-0.1.161-1.fc44.x86_64.rpm": {
+          "sha256": "3f7e000d4a355ab38c218ef982b0efc72cf9734e23e28afc4daad4698f8ccc71",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-controller-0.1.160-1.fc44.x86_64.rpm": {
-          "sha256": "7e98c3ee8da9c3ed9a76557a5835708970078976a3351c90e06a60ba5b1c05db",
+        "argusrm-controller-0.1.161-1.fc44.x86_64.rpm": {
+          "sha256": "7cf0a6b096b2dde8a3f1952dd6b86237cc26c41f1d89353e9cc89d21f88388c7",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-server-0.1.160-1.fc44.x86_64.rpm": {
-          "sha256": "c8851e52b9e6b6fcb412545036da5eec2a25844a329f01d0c16e4a4d4f83b2ae",
+        "argusrm-server-0.1.161-1.fc44.x86_64.rpm": {
+          "sha256": "3addfcae7086909722d2f5f6d2f49bf5aa0fae5298b3a68ed21ae27e61720653",
           "arch": "x86_64",
           "fedora": [
             44
