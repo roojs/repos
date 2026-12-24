@@ -1848,13 +1848,13 @@
       }
     },
     "sherpa-onnx": {
-      "tag": "v1.13.8-roojs1",
+      "tag": "v2.0.4-roojs2",
       "packages": {
-        "libsherpa-onnx-c-api-1.13.8-roojs1.fc44.x86_64.rpm": {
-          "sha256": "27b276f47492554bbcc41bdb8dc85c12a118209d3d8ce28d20f0f9888f0b4fa3"
+        "libsherpa-onnx-c-api-2.0.4-roojs2.fc44.x86_64.rpm": {
+          "sha256": "9daae1d430e37489e0f53cb9d0e2e0106da813385e6986933860e3f0710edae1"
         },
-        "libsherpa-onnx-c-api-devel-1.13.8-roojs1.fc44.x86_64.rpm": {
-          "sha256": "c5157c4cfa514a9f593dd8343399b192951c1f0b81beea9c528af1e8fa5acfc2"
+        "libsherpa-onnx-c-api-devel-2.0.4-roojs2.fc44.x86_64.rpm": {
+          "sha256": "fa7b72a0ab7c760f59e8bddda9f92bc70fd074086c2ea44519b47d3bcabe9957"
         }
       }
     },
