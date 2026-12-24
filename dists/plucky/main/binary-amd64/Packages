@@ -65,19 +65,19 @@ Description: Argus Remote Manager server
  registration on the server. That command does not use GTK.
 
 Package: ibus-sherpa-onnx
-Version: 0.3.9-1
+Version: 0.3.10-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
 Installed-Size: 454
-Depends: libadwaita-1-0 (>= 1.6~beta), libarchive13t64 (>= 3.0.4), libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libgee-0.8-2 (>= 0.20.0), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-4-1 (>= 4.9.3), libibus-1.0-5 (>= 1.5.18), libicu76 (>= 76.1-1~), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 12), ibus, libsherpa-onnx-c-api1, gstreamer1.0-plugins-good, gstreamer1.0-plugins-base, gstreamer1.0-pipewire | gstreamer1.0-pulseaudio, pkexec, polkitd, libgtk-4-bin
+Depends: libadwaita-1-0 (>= 1.6~beta), libarchive13t64 (>= 3.0.4), libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libgee-0.8-2 (>= 0.20.0), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-4-1 (>= 4.9.3), libibus-1.0-5 (>= 1.5.18), libicu76 (>= 76.1-1~), libjson-glib-1.0-0 (>= 1.5.2), libsoup-3.0-0 (>= 3.0.3), libstdc++6 (>= 12), ibus, libsherpa-onnx-c-api1 (>= 2.0.4), gstreamer1.0-plugins-good, gstreamer1.0-plugins-base, gstreamer1.0-pipewire | gstreamer1.0-pulseaudio, pkexec, polkitd, libgtk-4-bin
 Homepage: https://github.com/roojs/ibus-sherpa-onnx
 Priority: optional
 Section: utils
-Filename: pool/main/i/ibus-sherpa-onnx/ibus-sherpa-onnx_0.3.9-1_amd64.deb
-Size: 130670
-SHA256: a7caf82e9d64c6861c4bd7c9e3b4147eb5e4eb030e0bb9be46fd14f3bc26a184
-SHA1: 1b43eeea90f40101e8d2acbaf557b7d7d8dbba98
-MD5sum: e2c00c4f8a79688507c18910db891953
+Filename: pool/main/i/ibus-sherpa-onnx/ibus-sherpa-onnx_0.3.10-1_amd64.deb
+Size: 130618
+SHA256: 61714d0ed51764077024f84d74d7cde7afbef55a40b21161d6213a09335f6571
+SHA1: ef397f826a948856aea6db68ff01ee9458d53115
+MD5sum: b876af7448f665276acc7a778649437c
 Description: IBus speech dictation engine using sherpa-onnx
  Local streaming speech-to-text as an IBus input method, powered by
  sherpa-onnx (Nemotron online transducer).

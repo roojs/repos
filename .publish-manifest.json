@@ -939,10 +939,10 @@
       }
     },
     "ibus-sherpa-onnx": {
-      "tag": "v0.3.9",
+      "tag": "v0.3.10",
       "packages": {
-        "ibus-sherpa-onnx_0.3.9-1_amd64.deb": {
-          "sha256": "a7caf82e9d64c6861c4bd7c9e3b4147eb5e4eb030e0bb9be46fd14f3bc26a184",
+        "ibus-sherpa-onnx_0.3.10-1_amd64.deb": {
+          "sha256": "61714d0ed51764077024f84d74d7cde7afbef55a40b21161d6213a09335f6571",
           "suites": [
             "trixie",
             "plucky",
@@ -1840,10 +1840,10 @@
       }
     },
     "ibus-sherpa-onnx": {
-      "tag": "v0.3.9",
+      "tag": "v0.3.10",
       "packages": {
-        "ibus-sherpa-onnx-0.3.9-1.fc44.x86_64.rpm": {
-          "sha256": "bb4cfeea6c90a71e7b2a24b3cd0430ed6e9fb046e9d831ab014f5189a2fa6a86"
+        "ibus-sherpa-onnx-0.3.10-1.fc44.x86_64.rpm": {
+          "sha256": "5602fd874f8218b89541a8ebcfe1ecf03f97aa2e701b09037c48cd657bcdcb83"
         }
       }
     },
