@@ -953,10 +953,10 @@
       }
     },
     "sherpa-onnx": {
-      "tag": "v1.13.8-roojs1",
+      "tag": "v2.0.4-roojs3",
       "packages": {
-        "libsherpa-onnx-c-api-dev_1.13.8-roojs1_amd64.deb": {
-          "sha256": "f50d35ec66eacfd2ccd10e7970b5600666864897416258932119d21491661415",
+        "libsherpa-onnx-c-api-dev_2.0.4-roojs3_amd64.deb": {
+          "sha256": "e64005e84e7790d66579eff0c6720d820983cc786b121d32ee6497902bba40a0",
           "suites": [
             "trixie",
             "plucky",
@@ -964,8 +964,8 @@
             "resolute"
           ]
         },
-        "libsherpa-onnx-c-api1_1.13.8-roojs1_amd64.deb": {
-          "sha256": "95ff5d7cc209e4bcd730dec3e160427825fbca24d89fb170bf803458f6c61340",
+        "libsherpa-onnx-c-api1_2.0.4-roojs3_amd64.deb": {
+          "sha256": "98e9f2289e47ab30344b33d140d6ac4e18e619c3948930214cce2f55e23b1691",
           "suites": [
             "trixie",
             "plucky",
@@ -1848,13 +1848,13 @@
       }
     },
     "sherpa-onnx": {
-      "tag": "v2.0.4-roojs2",
+      "tag": "v2.0.4-roojs3",
       "packages": {
-        "libsherpa-onnx-c-api-2.0.4-roojs2.fc44.x86_64.rpm": {
-          "sha256": "9daae1d430e37489e0f53cb9d0e2e0106da813385e6986933860e3f0710edae1"
+        "libsherpa-onnx-c-api-2.0.4-roojs3.fc44.x86_64.rpm": {
+          "sha256": "f446d2a8a07582a1a1be8d4227f40ca3f39bfe467790583da0211ec247d5c9b1"
         },
-        "libsherpa-onnx-c-api-devel-2.0.4-roojs2.fc44.x86_64.rpm": {
-          "sha256": "fa7b72a0ab7c760f59e8bddda9f92bc70fd074086c2ea44519b47d3bcabe9957"
+        "libsherpa-onnx-c-api-devel-2.0.4-roojs3.fc44.x86_64.rpm": {
+          "sha256": "114beae7eeab8ea7dc9beb90fd44d3d64e404aa068df1d792b8000272e297ed3"
         }
       }
     },

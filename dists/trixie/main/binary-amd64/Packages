@@ -1067,19 +1067,19 @@ Description: GTK chat widget library for OLLMchat
 
 Package: libsherpa-onnx-c-api-dev
 Source: sherpa-onnx
-Version: 1.13.8-roojs1
+Version: 2.0.4-roojs3
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 246
-Depends: libsherpa-onnx-c-api1 (= 1.13.8-roojs1), libonnxruntime-dev
+Installed-Size: 317
+Depends: libsherpa-onnx-c-api1 (= 2.0.4-roojs3), libonnxruntime-dev
 Homepage: https://github.com/roojs/sherpa-onnx
 Priority: optional
 Section: libdevel
-Filename: pool/main/s/sherpa-onnx/libsherpa-onnx-c-api-dev_1.13.8-roojs1_amd64.deb
-Size: 32904
-SHA256: f50d35ec66eacfd2ccd10e7970b5600666864897416258932119d21491661415
-SHA1: 27c403dd7887019a3b99eaea150cc3a1fb1c3b78
-MD5sum: 9a250964256eb1b983bd30dcd6c8f1d0
+Filename: pool/main/s/sherpa-onnx/libsherpa-onnx-c-api-dev_2.0.4-roojs3_amd64.deb
+Size: 43300
+SHA256: e64005e84e7790d66579eff0c6720d820983cc786b121d32ee6497902bba40a0
+SHA1: 42a124f510996a2c634fbcec81b815b02b53f7ca
+MD5sum: d766717e0d278edc7edf22fb931c05d8
 Description: Development files for sherpa-onnx C API
  sherpa-onnx provides speech recognition and related APIs on top of
  ONNX Runtime.
@@ -1088,19 +1088,19 @@ Description: Development files for sherpa-onnx C API
 
 Package: libsherpa-onnx-c-api1
 Source: sherpa-onnx
-Version: 1.13.8-roojs1
+Version: 2.0.4-roojs3
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 2990
+Installed-Size: 6430
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libonnxruntime1.21 (>= 1.21.0), libstdc++6 (>= 14)
 Homepage: https://github.com/roojs/sherpa-onnx
 Priority: optional
 Section: libs
-Filename: pool/main/s/sherpa-onnx/libsherpa-onnx-c-api1_1.13.8-roojs1_amd64.deb
-Size: 1080168
-SHA256: 95ff5d7cc209e4bcd730dec3e160427825fbca24d89fb170bf803458f6c61340
-SHA1: 701d4b2f3a51f32a99daba55ae6d3d30af9394b7
-MD5sum: d7a378fab8653f84811d60aeb57f715e
+Filename: pool/main/s/sherpa-onnx/libsherpa-onnx-c-api1_2.0.4-roojs3_amd64.deb
+Size: 2013170
+SHA256: 98e9f2289e47ab30344b33d140d6ac4e18e619c3948930214cce2f55e23b1691
+SHA1: 14e27d079b6a26312dcd51edb47daf82af871d5d
+MD5sum: 0508d5731970b690c9486b17cb1e6823
 Description: sherpa-onnx C API shared library
  sherpa-onnx provides speech recognition and related APIs on top of
  ONNX Runtime.
