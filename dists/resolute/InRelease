@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: resolute
-Date: Thu, 24 Dec 2026 15:01:12 UTC
+Date: Fri, 25 Dec 2026 13:03:10 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
 MD5Sum:
- 1b28bc0d5a3d5720f6287859ecf41bfa 76096 main/binary-amd64/Packages
- 33c1a2a55890c0441e196d2a86a4a00a 16639 main/binary-amd64/Packages.gz
+ d246fcc8171e6f8be901e432f8d3604b 76120 main/binary-amd64/Packages
+ 375c6cc68d5dd0ad1abf688447b412b6 16654 main/binary-amd64/Packages.gz
  15e6b13d549a04d1ab31262d0efe0fc5 119 main/binary-amd64/Release
 SHA1:
- 058af8012a70dc5e3e5207161c6a6a5fb734d7c8 76096 main/binary-amd64/Packages
- 1eabbbfd00432a727e60cbf86c0a08e5e7d3931e 16639 main/binary-amd64/Packages.gz
+ 12900399e274ab3fe2f078dfe89d259ee487468c 76120 main/binary-amd64/Packages
+ 7487989331e9aadce46cf4977807d2aa0d44ace6 16654 main/binary-amd64/Packages.gz
  d9825599bf36520e3980724ae4c7c95bd378a76b 119 main/binary-amd64/Release
 SHA256:
- 0aee7aaf9404851c953d5b98f885178be6659e5b4918a1950c0873e8cac79a55 76096 main/binary-amd64/Packages
- a5ebee430c481cedd2bb14842bf69929fc68a9fbbb4232120942a21b88752b04 16639 main/binary-amd64/Packages.gz
+ e96a0ab126a5770f393929831f7fb2c52c07cc188eae023d9f5f7bff2a15e1cc 76120 main/binary-amd64/Packages
+ 29f1369bb5898291a03220f8fed549ee82ed5f99555f82c49ac04da4ddc75d84 16654 main/binary-amd64/Packages.gz
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCay0zuAAKCRADhhQ8Yzk0
-cJ5JAP0W+8LUzoacvs6372vz+TOvtuAw0NHRcGfPFiLCeTWb0gEA6Ozk+8hobZ/h
-RkJ+lque8BdWUK6hk4Y301edqkD9Lw4=
-=IRyc
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCay5pjwAKCRADhhQ8Yzk0
+cMiIAP4uwGXGVxJd/eryjLS6megbNn7yWTbNuAUdMcEWWSl6fQEAwzCMUIGGL6qO
+AmDZvX2VW7p8siYduB1zLSbqAa4NSAA=
+=vKVS
 -----END PGP SIGNATURE-----
