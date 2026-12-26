@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: roojs
 Label: roojs
 Codename: trixie
-Date: Sat, 26 Dec 2026 12:27:27 UTC
+Date: Sat, 26 Dec 2026 22:18:11 UTC
 Architectures: amd64
 Components: main
 Description: Official APT repository for roojs packages
@@ -22,8 +22,8 @@ SHA256:
  44920f36c8d1f6ab673dc5cbae64fc9fcfbad8012d93969bfb8d2e95ea3c2cd0 119 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCay+yrwAKCRADhhQ8Yzk0
-cEY1AQC5YpkWrX/iyeYLgMTHd74wSb9TNK3X7nidhaM0wHPdjgD/f7/TsmmLpX9E
-4oE1dB4+JbpErbd4aOsfSmLXTr/tMQo=
-=OGe0
+iHUEARYKAB0WIQS/C3FDZ+cTSZdvpl4DhhQ8Yzk0cAUCazA9JQAKCRADhhQ8Yzk0
+cONgAQDp2rf5jzioojFL2nKyLSYwMkW/4+e55ZVyDTP67k5YqwEA2JdMrS0QgXGL
+3TgzcnkrNsTt3GbFxonnSTpcGNFlmgg=
+=aQNY
 -----END PGP SIGNATURE-----
