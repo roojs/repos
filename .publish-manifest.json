@@ -824,32 +824,32 @@
     "llama.cpp": {
       "tag": "1:1.2.0+dfsg-1",
       "packages": {
-        "libggml-dev_1.3.0-1_amd64.deb": {
-          "sha256": "5fe3ea6debc9a73feff491cef2a11d41721a1b1ffe2f2c1c465938ce354bb4f2",
+        "libggml-dev_1.3.0-3~exp1_amd64.deb": {
+          "sha256": "d6a102ad6da0a373295f6d79a2a6ae24559fab46eb4e6a8ab97b007109691c6c",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-blas_1.3.0-1_amd64.deb": {
-          "sha256": "645528b3a03e1b3a2b93bd21f0d61cd35bce072d3811fe56dd393da7a52a69eb",
+        "libggml1-backend-blas_1.3.0-3~exp1_amd64.deb": {
+          "sha256": "14f874bf10e006e64217384db11ce6fb81715eec59898ff4e80b46df2b519d6a",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-rpc_1.3.0-1_amd64.deb": {
-          "sha256": "b34d40890e9873890226fe3ec1cae4ed050291d0eddbf6a49600d4a2d0040b74",
+        "libggml1-backend-rpc_1.3.0-3~exp1_amd64.deb": {
+          "sha256": "36bb7b1b9eb3654c5645f67ea1aa95e463b2fa6729e6361f93a93bafb653e89d",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1-backend-vulkan_1.3.0-1_amd64.deb": {
-          "sha256": "92c2bb240e437429a4aae8cce8730c8d10093abc7b6ecf7ad92ed5ea5b13475d",
+        "libggml1-backend-vulkan_1.3.0-3~exp1_amd64.deb": {
+          "sha256": "bb61f2e031417c6173d0b75f511414f1c855dea696961ff1c695c7f7aa04d622",
           "suites": [
             "resolute"
           ]
         },
-        "libggml1_1.3.0-1_amd64.deb": {
-          "sha256": "edaa9e80334658f15a69ca6f6f509341867b4e79b58caa1adac7b2ec25c9e689",
+        "libggml1_1.3.0-3~exp1_amd64.deb": {
+          "sha256": "75b8c7ac198d7d167d8956cc69f33e8d42aa61a2e63c58325011d862682f4eb3",
           "suites": [
             "resolute"
           ]
@@ -862,6 +862,12 @@
         },
         "libllama1_1.2.0+dfsg-1_amd64.deb": {
           "sha256": "70277702d3e8340db7ee3200c146bbdf0778f531c4a30924c1ff33cb5549574a",
+          "suites": [
+            "resolute"
+          ]
+        },
+        "libshaderc1_2026.5-1_amd64.deb": {
+          "sha256": "b69790041118357c221a806a6ddaa9e1c421b4a6c1c3c3fb8d3625aa79296128",
           "suites": [
             "resolute"
           ]
@@ -1294,10 +1300,10 @@
       }
     },
     "argusrm": {
-      "tag": "v0.1.165",
+      "tag": "v0.1.166",
       "packages": {
-        "argusrm-agent_0.1.165-1_amd64.deb": {
-          "sha256": "1a70bc183732fe642b469ab15c31baf316e227cdf0bd40d283281d30bcd881d7",
+        "argusrm-agent_0.1.166-1_amd64.deb": {
+          "sha256": "4d40ca6e551566d261d90f5ff6c2107270b24a5674c4fba74c4b63e6e2bf21fa",
           "suites": [
             "trixie",
             "plucky",
@@ -1305,8 +1311,8 @@
             "resolute"
           ]
         },
-        "argusrm-controller_0.1.165-1_amd64.deb": {
-          "sha256": "225c54833b025da5e1fac1b10e3717b870e7b6e465d0f1fa2771d04b02c8c7d9",
+        "argusrm-controller_0.1.166-1_amd64.deb": {
+          "sha256": "3b18d6d0c4f62f6b03da8ae6c59973ce6f25c6fa33fd2094acfd4195e19a1081",
           "suites": [
             "trixie",
             "plucky",
@@ -1314,8 +1320,8 @@
             "resolute"
           ]
         },
-        "argusrm-server_0.1.165-1_amd64.deb": {
-          "sha256": "5813c2a1a18286e189f9dc1d5131cfb10fc00e80afb407a13b84cf1d66446b20",
+        "argusrm-server_0.1.166-1_amd64.deb": {
+          "sha256": "ce060de5ab2ec11376eced017776fb13c15dd5e7e2938e57d3a43a8659a5cdd8",
           "suites": [
             "trixie",
             "plucky",
@@ -2046,31 +2052,31 @@
       }
     },
     "argusrm": {
-      "tag": "v0.1.165",
+      "tag": "v0.1.166",
       "packages": {
-        "argusrm-agent-0.1.165-1.fc44.x86_64.rpm": {
-          "sha256": "616a3fca40cacb6d620b9c64386b6e6f129da14806ddb6c001ba88588896c6c1",
+        "argusrm-agent-0.1.166-1.fc44.x86_64.rpm": {
+          "sha256": "b33f2440ce9514a615a0c032cb4db4f0d00dac71b952aabbfdc46b60bf198d6b",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-agent-gtk-0.1.165-1.fc44.x86_64.rpm": {
-          "sha256": "6e5448c58fca7e8426dc4c21e58d8adad454889ab26ef22ee1b3048edbe6748e",
+        "argusrm-agent-gtk-0.1.166-1.fc44.x86_64.rpm": {
+          "sha256": "c549beb29c0ecbd853f019acb86e2b202ee0ccbfcae080a0a69932f22945b2ad",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-controller-0.1.165-1.fc44.x86_64.rpm": {
-          "sha256": "495009d680ea0be4746240587643e130ab47d5570262fcf64066d54b07a9eadf",
+        "argusrm-controller-0.1.166-1.fc44.x86_64.rpm": {
+          "sha256": "45f892133a04a02e068901db1f0828aba788581feeef85197b8f37bb732d347e",
           "arch": "x86_64",
           "fedora": [
             44
           ]
         },
-        "argusrm-server-0.1.165-1.fc44.x86_64.rpm": {
-          "sha256": "1bb97af339854e84a9953416b708dd6b205e37f6f1e3928adb73b44dc129c4da",
+        "argusrm-server-0.1.166-1.fc44.x86_64.rpm": {
+          "sha256": "82b42b1414379ef1961e3dca95a0e59066402a3a33ef4a93d0859ff2cde8338b",
           "arch": "x86_64",
           "fedora": [
             44

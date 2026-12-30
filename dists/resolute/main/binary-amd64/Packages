@@ -1,9 +1,9 @@
 Package: argusrm-agent
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 565
+Installed-Size: 564
 Depends: libocrpc1, libocsqlite1, libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.8.1), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Breaks: argusrm-agent-cli
@@ -11,11 +11,11 @@ Replaces: argusrm-agent-cli
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-agent_0.1.165-1_amd64.deb
-Size: 176604
-SHA256: 1a70bc183732fe642b469ab15c31baf316e227cdf0bd40d283281d30bcd881d7
-SHA1: 7740801249c36c577798c394ee67d62b1961e4a9
-MD5sum: d136c375d64e55f062cd77076e3f051f
+Filename: pool/main/a/argusrm/argusrm-agent_0.1.166-1_amd64.deb
+Size: 176356
+SHA256: 4d40ca6e551566d261d90f5ff6c2107270b24a5674c4fba74c4b63e6e2bf21fa
+SHA1: 34b955268b740114fbab2308734f34b8a7ba02c2
+MD5sum: 67336ffcc6941164f471ed65ab0aff6c
 Description: Argus Remote Manager command-line agent
  This package installs the agent on a managed Linux machine. The command
  is argusrm-agent. It does not use GTK. Registration from the command
@@ -24,19 +24,19 @@ Description: Argus Remote Manager command-line agent
 
 Package: argusrm-controller
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1921
+Installed-Size: 1924
 Depends: libocrpc1, libocsqlite1, libadwaita-1-0 (>= 1.7~alpha), libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libdex-1-1 (>= 0.1.0), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.64.0), libgnutls30t64 (>= 3.7.5), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9), libwinpr3-3 (>= 3.0.0), libxlsxwriter8 (>= 1.1.8)
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-controller_0.1.165-1_amd64.deb
-Size: 598712
-SHA256: 225c54833b025da5e1fac1b10e3717b870e7b6e465d0f1fa2771d04b02c8c7d9
-SHA1: 32f4da9ebcacddc21e693c1159fee8d2b563ae9d
-MD5sum: b6cfc401cbe06262565c8bc46946e026
+Filename: pool/main/a/argusrm/argusrm-controller_0.1.166-1_amd64.deb
+Size: 598616
+SHA256: 3b18d6d0c4f62f6b03da8ae6c59973ce6f25c6fa33fd2094acfd4195e19a1081
+SHA1: e87ec7bbccc4df63b09bd4b64c24e99c5b36ef5f
+MD5sum: 7f29c9ce6e5c1dc0fadf703500f4fca8
 Description: Argus Remote Manager controller
  This package contains the desktop controller. It enrolls with an Argus
  Remote Manager server and opens the management window. Registration on
@@ -44,20 +44,20 @@ Description: Argus Remote Manager controller
 
 Package: argusrm-server
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1874
+Installed-Size: 1877
 Depends: adduser, libocrpc1, libocsqlite1, libosinfo-bin, osinfo-db, osinfo-db-tools, libc6 (>= 2.34), libcap2 (>= 1:2.10), libgee-0.8-2 (>= 0.10.1), libgit2-1.9 (>= 1.9.0), libgit2-glib-1.0-0 (>= 0.26.2), libglib2.0-0t64 (>= 2.60.0), libgnutls30t64 (>= 3.7.5), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnftables1 (>= 1.0.2), libnl-3-200 (>= 3.2.21), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 3.1.3), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-server_0.1.165-1_amd64.deb
-Size: 504306
-SHA256: 5813c2a1a18286e189f9dc1d5131cfb10fc00e80afb407a13b84cf1d66446b20
-SHA1: 2f2bfc77f78432963741e7cbfc4fe2fcf2905455
-MD5sum: c834d2f50c7025eeb741ba4e8c5bbd6e
+Filename: pool/main/a/argusrm/argusrm-server_0.1.166-1_amd64.deb
+Size: 504458
+SHA256: ce060de5ab2ec11376eced017776fb13c15dd5e7e2938e57d3a43a8659a5cdd8
+SHA1: 3016b97464685ca28e362ec5f3aa5f75d34add18
+MD5sum: a16337a7d89a32f907127b10bb9fbfe9
 Description: Argus Remote Manager server
  Argus Remote Manager enrolls managed machines, provides authenticated
  downloads, and coordinates remote management operations. This package
@@ -90,22 +90,22 @@ Description: IBus speech dictation engine using sherpa-onnx
 
 Package: libggml-dev
 Source: ggml
-Version: 1.3.0-1
+Version: 1.3.0-3~exp1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 258
-Depends: libggml1 (= 1.3.0-1)
+Depends: libggml1 (= 1.3.0-3~exp1)
 Breaks: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Replaces: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libdevel
-Filename: pool/main/g/ggml/libggml-dev_1.3.0-1_amd64.deb
-Size: 50064
-SHA256: 5fe3ea6debc9a73feff491cef2a11d41721a1b1ffe2f2c1c465938ce354bb4f2
-SHA1: f41fd20cd8e95b0e5513401877dd006d7ad65081
-MD5sum: 3aa9031b3c112196e8e58c52e044d3ad
+Filename: pool/main/g/ggml/libggml-dev_1.3.0-3~exp1_amd64.deb
+Size: 50248
+SHA256: d6a102ad6da0a373295f6d79a2a6ae24559fab46eb4e6a8ab97b007109691c6c
+SHA1: bb69fe8346d1239f8371ca107cacaa40cb9f0ad5
+MD5sum: ac907696232d71a6ba374ee6cba39e11
 Description: Tensor library for machine learning - development files
  ggml is a tensor library for machine learning with the following features:
  .
@@ -124,7 +124,7 @@ Description: Tensor library for machine learning - development files
 
 Package: libggml1
 Source: ggml
-Version: 1.3.0-1
+Version: 1.3.0-3~exp1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 17496
@@ -136,11 +136,11 @@ Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1_1.3.0-1_amd64.deb
-Size: 1960592
-SHA256: edaa9e80334658f15a69ca6f6f509341867b4e79b58caa1adac7b2ec25c9e689
-SHA1: 435734a9f4448790d3f4f0eea8570905ab5a7c6a
-MD5sum: 1756efc42cc18e3d967d5501fdab8427
+Filename: pool/main/g/ggml/libggml1_1.3.0-3~exp1_amd64.deb
+Size: 1961764
+SHA256: 75b8c7ac198d7d167d8956cc69f33e8d42aa61a2e63c58325011d862682f4eb3
+SHA1: 26ff34d527d725705f6b6dc24d0cde4783fe0e1f
+MD5sum: 42451da4c7f2187501a43886b2aebd70
 Description: Tensor library for machine learning - libraries
  ggml is a tensor library for machine learning with the following features:
  .
@@ -159,22 +159,22 @@ Description: Tensor library for machine learning - libraries
 
 Package: libggml1-backend-blas
 Source: ggml
-Version: 1.3.0-1
+Version: 1.3.0-3~exp1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 70
-Depends: libggml1 (= 1.3.0-1), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Depends: libggml1 (= 1.3.0-3~exp1), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.3.0-1)
+Provides: libggml1-backend (= 1.3.0-3~exp1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-blas_1.3.0-1_amd64.deb
-Size: 24720
-SHA256: 645528b3a03e1b3a2b93bd21f0d61cd35bce072d3811fe56dd393da7a52a69eb
-SHA1: ab4d59709578d8c6fa40d29cc8c6178329d443be
-MD5sum: 01b4b875b795161dcc845b40e5e391fd
+Filename: pool/main/g/ggml/libggml1-backend-blas_1.3.0-3~exp1_amd64.deb
+Size: 24788
+SHA256: 14f874bf10e006e64217384db11ce6fb81715eec59898ff4e80b46df2b519d6a
+SHA1: 410b226cd852b824a2d2f357ac31efd32204ed42
+MD5sum: d74ab600c0e397da8e2fd602ddc48f30
 Description: Tensor library for machine learning - BLAS backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -193,22 +193,22 @@ Description: Tensor library for machine learning - BLAS backend
 
 Package: libggml1-backend-rpc
 Source: ggml
-Version: 1.3.0-1
+Version: 1.3.0-3~exp1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 298
-Depends: libggml1 (= 1.3.0-1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Depends: libggml1 (= 1.3.0-3~exp1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.3.0-1)
+Provides: libggml1-backend (= 1.3.0-3~exp1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-rpc_1.3.0-1_amd64.deb
-Size: 97392
-SHA256: b34d40890e9873890226fe3ec1cae4ed050291d0eddbf6a49600d4a2d0040b74
-SHA1: 75c0d82517f201b78e07217d1f1a8b4d81273d1b
-MD5sum: 5b6ef25372225c6cf8183669573b4c2a
+Filename: pool/main/g/ggml/libggml1-backend-rpc_1.3.0-3~exp1_amd64.deb
+Size: 97696
+SHA256: 36bb7b1b9eb3654c5645f67ea1aa95e463b2fa6729e6361f93a93bafb653e89d
+SHA1: 2c09470bb857f865b786521ca8215a7cb3035050
+MD5sum: bd83ac784823e98c6b2ee912e8cc97d7
 Description: Tensor library for machine learning - RPC backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -227,22 +227,22 @@ Description: Tensor library for machine learning - RPC backend
 
 Package: libggml1-backend-vulkan
 Source: ggml
-Version: 1.3.0-1
+Version: 1.3.0-3~exp1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 3478
-Depends: libggml1 (= 1.3.0-1), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libshaderc1 (>= 2022.2-1), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
+Depends: libggml1 (= 1.3.0-3~exp1), libshaderc1 (>= 2026.4), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
 Suggests: mesa-vulkan-drivers, nvidia-vulkan-icd
-Provides: libggml1-backend (= 1.3.0-1)
+Provides: libggml1-backend (= 1.3.0-3~exp1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.3.0-1_amd64.deb
-Size: 711072
-SHA256: 92c2bb240e437429a4aae8cce8730c8d10093abc7b6ecf7ad92ed5ea5b13475d
-SHA1: c785ee6dad87f03d30bc4e5d291290abae043b30
-MD5sum: 08c1f3a711609c6e447e05558737dc92
+Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.3.0-3~exp1_amd64.deb
+Size: 711208
+SHA256: bb61f2e031417c6173d0b75f511414f1c855dea696961ff1c695c7f7aa04d622
+SHA1: 0edeeed972e307bc90afd8a390e33a364f5bf2a7
+MD5sum: 6edaea5024b2abeb6081ea36d5d92549
 Description: Tensor library for machine learning - Vulkan backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -1064,6 +1064,35 @@ Description: GTK chat widget library for OLLMchat
  and embeddable libraries for other applications.
  .
  This package contains libollmchatgtk.so.
+
+Package: libshaderc1
+Source: shaderc
+Version: 2026.5-1
+Architecture: amd64
+Maintainer: Philippe SWARTVAGHER <phil.swart@gmx.fr>
+Installed-Size: 10458
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Built-Using: glslang (= 16.6.0-1), spirv-tools (= 2026.4~rc2-1)
+Multi-Arch: same
+Homepage: https://github.com/google/shaderc/
+Priority: optional
+Section: libs
+Filename: pool/main/s/shaderc/libshaderc1_2026.5-1_amd64.deb
+Size: 2874192
+SHA256: b69790041118357c221a806a6ddaa9e1c421b4a6c1c3c3fb8d3625aa79296128
+SHA1: 924799c10643516a5ba4e6793d605832cf1a0ea2
+MD5sum: f110dd37023406dd354e2fa634f99905
+Description: Library API for accessing glslc functionality - shared libraries
+ glslc wraps around core functionality in glslang and SPIRV-Tools. glslc and
+ its library aims to provide:
+    - a command line compiler with GCC- and Clang-like usage, for better
+    integration with build systems;
+    - an API where functionality can be added without breaking existing clients;
+    - an API supporting standard concurrency patterns across multiple operating
+    systems;
+    - increased functionality such as file #include support.
+ .
+ This package contains shared libraries.
 
 Package: libsherpa-onnx-c-api-dev
 Source: sherpa-onnx

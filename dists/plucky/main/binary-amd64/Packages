@@ -1,9 +1,9 @@
 Package: argusrm-agent
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 565
+Installed-Size: 564
 Depends: libocrpc1, libocsqlite1, libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.8.1), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Breaks: argusrm-agent-cli
@@ -11,11 +11,11 @@ Replaces: argusrm-agent-cli
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-agent_0.1.165-1_amd64.deb
-Size: 176604
-SHA256: 1a70bc183732fe642b469ab15c31baf316e227cdf0bd40d283281d30bcd881d7
-SHA1: 7740801249c36c577798c394ee67d62b1961e4a9
-MD5sum: d136c375d64e55f062cd77076e3f051f
+Filename: pool/main/a/argusrm/argusrm-agent_0.1.166-1_amd64.deb
+Size: 176356
+SHA256: 4d40ca6e551566d261d90f5ff6c2107270b24a5674c4fba74c4b63e6e2bf21fa
+SHA1: 34b955268b740114fbab2308734f34b8a7ba02c2
+MD5sum: 67336ffcc6941164f471ed65ab0aff6c
 Description: Argus Remote Manager command-line agent
  This package installs the agent on a managed Linux machine. The command
  is argusrm-agent. It does not use GTK. Registration from the command
@@ -24,19 +24,19 @@ Description: Argus Remote Manager command-line agent
 
 Package: argusrm-controller
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1921
+Installed-Size: 1924
 Depends: libocrpc1, libocsqlite1, libadwaita-1-0 (>= 1.7~alpha), libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libdex-1-1 (>= 0.1.0), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.64.0), libgnutls30t64 (>= 3.7.5), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9), libwinpr3-3 (>= 3.0.0), libxlsxwriter8 (>= 1.1.8)
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-controller_0.1.165-1_amd64.deb
-Size: 598712
-SHA256: 225c54833b025da5e1fac1b10e3717b870e7b6e465d0f1fa2771d04b02c8c7d9
-SHA1: 32f4da9ebcacddc21e693c1159fee8d2b563ae9d
-MD5sum: b6cfc401cbe06262565c8bc46946e026
+Filename: pool/main/a/argusrm/argusrm-controller_0.1.166-1_amd64.deb
+Size: 598616
+SHA256: 3b18d6d0c4f62f6b03da8ae6c59973ce6f25c6fa33fd2094acfd4195e19a1081
+SHA1: e87ec7bbccc4df63b09bd4b64c24e99c5b36ef5f
+MD5sum: 7f29c9ce6e5c1dc0fadf703500f4fca8
 Description: Argus Remote Manager controller
  This package contains the desktop controller. It enrolls with an Argus
  Remote Manager server and opens the management window. Registration on
@@ -44,20 +44,20 @@ Description: Argus Remote Manager controller
 
 Package: argusrm-server
 Source: argusrm
-Version: 0.1.165-1
+Version: 0.1.166-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1874
+Installed-Size: 1877
 Depends: adduser, libocrpc1, libocsqlite1, libosinfo-bin, osinfo-db, osinfo-db-tools, libc6 (>= 2.34), libcap2 (>= 1:2.10), libgee-0.8-2 (>= 0.10.1), libgit2-1.9 (>= 1.9.0), libgit2-glib-1.0-0 (>= 0.26.2), libglib2.0-0t64 (>= 2.60.0), libgnutls30t64 (>= 3.7.5), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnftables1 (>= 1.0.2), libnl-3-200 (>= 3.2.21), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 3.1.3), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-server_0.1.165-1_amd64.deb
-Size: 504306
-SHA256: 5813c2a1a18286e189f9dc1d5131cfb10fc00e80afb407a13b84cf1d66446b20
-SHA1: 2f2bfc77f78432963741e7cbfc4fe2fcf2905455
-MD5sum: c834d2f50c7025eeb741ba4e8c5bbd6e
+Filename: pool/main/a/argusrm/argusrm-server_0.1.166-1_amd64.deb
+Size: 504458
+SHA256: ce060de5ab2ec11376eced017776fb13c15dd5e7e2938e57d3a43a8659a5cdd8
+SHA1: 3016b97464685ca28e362ec5f3aa5f75d34add18
+MD5sum: a16337a7d89a32f907127b10bb9fbfe9
 Description: Argus Remote Manager server
  Argus Remote Manager enrolls managed machines, provides authenticated
  downloads, and coordinates remote management operations. This package
