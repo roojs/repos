@@ -1,9 +1,9 @@
 Package: argusrm-agent
 Source: argusrm
-Version: 0.1.168-1
+Version: 0.1.169-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 564
+Installed-Size: 568
 Depends: libocrpc1, libocsqlite1, libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libgee-0.8-2 (>= 0.8.3), libglib2.0-0t64 (>= 2.80.0), libgnutls30t64 (>= 3.8.1), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Breaks: argusrm-agent-cli
@@ -11,11 +11,11 @@ Replaces: argusrm-agent-cli
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-agent_0.1.168-1_amd64.deb
-Size: 175670
-SHA256: f996b6c407267a19257de342c7a6486a56ca391d345efc25c918626b4dae62b9
-SHA1: ef602c8ec54c9016b9f41244ddd7980d2c8faf2e
-MD5sum: 62f55947ce670a381d824d00befe254e
+Filename: pool/main/a/argusrm/argusrm-agent_0.1.169-1_amd64.deb
+Size: 176892
+SHA256: f49917e56b5592787d2009d33dffbe856be8fea4c4f81f98a9a7eddb634a28df
+SHA1: fb12b186705c1d6a6d125ceaa4e7e00f9a262075
+MD5sum: 6e4d4c728c14eb66756c07b8c6b3ad34
 Description: Argus Remote Manager command-line agent
  This package installs the agent on a managed Linux machine. The command
  is argusrm-agent. It does not use GTK. Registration from the command
@@ -24,19 +24,19 @@ Description: Argus Remote Manager command-line agent
 
 Package: argusrm-controller
 Source: argusrm
-Version: 0.1.168-1
+Version: 0.1.169-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1940
+Installed-Size: 1988
 Depends: libocrpc1, libocsqlite1, libadwaita-1-0 (>= 1.7~alpha), libavahi-common3 (>= 0.6.16), libavahi-gobject0 (>= 0.6.22), libc6 (>= 2.34), libdex-1-1 (>= 0.1.0), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libgee-0.8-2 (>= 0.14.0), libglib2.0-0t64 (>= 2.64.0), libgnutls30t64 (>= 3.7.5), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.7.0), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9), libwinpr3-3 (>= 3.0.0), libxlsxwriter8 (>= 1.1.8)
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-controller_0.1.168-1_amd64.deb
-Size: 601348
-SHA256: fef51ef9e395360694b8ac6df58ec8aa1d19c07eb485416770f4826f24e3b35e
-SHA1: 39de82a412c25f8d331be5c7b8837c7320767667
-MD5sum: d587c96f1ac048599c24eb162034a3de
+Filename: pool/main/a/argusrm/argusrm-controller_0.1.169-1_amd64.deb
+Size: 616918
+SHA256: e5b023c27cd7798e8d58d1313602c7e13a9a6296caa208acbd1a3be9cc2b79dd
+SHA1: 92b20dd0c27de49664439469adcabf75463a118d
+MD5sum: 3675c20353dfc67600b3d7ef0b9a6cd6
 Description: Argus Remote Manager controller
  This package contains the desktop controller. It enrolls with an Argus
  Remote Manager server and opens the management window. Registration on
@@ -44,20 +44,20 @@ Description: Argus Remote Manager controller
 
 Package: argusrm-server
 Source: argusrm
-Version: 0.1.168-1
+Version: 0.1.169-1
 Architecture: amd64
 Maintainer: Alan Knowles <alan@roojs.com>
-Installed-Size: 1877
+Installed-Size: 1941
 Depends: adduser, libocrpc1, libocsqlite1, libosinfo-bin, osinfo-db, osinfo-db-tools, libc6 (>= 2.34), libcap2 (>= 1:2.10), libgee-0.8-2 (>= 0.10.1), libgit2-1.9 (>= 1.9.0), libgit2-glib-1.0-0 (>= 0.26.2), libglib2.0-0t64 (>= 2.60.0), libgnutls30t64 (>= 3.7.5), libjson-glib-1.0-0 (>= 1.5.2), libldns3t64 (>= 1.7.1), libnftables1 (>= 1.0.2), libnl-3-200 (>= 3.2.21), libnl-route-3-200 (>= 3.7.0), libsoup-3.0-0 (>= 3.1.3), libsqlite3-0 (>= 3.5.9)
 Recommends: avahi-daemon
 Homepage: https://github.com/roojs/argusrm
 Priority: optional
 Section: admin
-Filename: pool/main/a/argusrm/argusrm-server_0.1.168-1_amd64.deb
-Size: 504980
-SHA256: 1dc42b2fd96e6476fda6d98d1922785b2c64713c464671f854dda1ca1bc999cf
-SHA1: e31f866c221187bd807267868b7b8dc554e22a01
-MD5sum: 02eb5b166f640e7766e7784df40169cf
+Filename: pool/main/a/argusrm/argusrm-server_0.1.169-1_amd64.deb
+Size: 521938
+SHA256: 5fdd89b1081c35a8d89c575d22573958aeac39dc4809fc462ff14111998e128b
+SHA1: dc332ddd930a7fb03890dc9d43f1a7646fb0673a
+MD5sum: 0bb24c9ab4cc62b2c51a1b546e002cf6
 Description: Argus Remote Manager server
  Argus Remote Manager enrolls managed machines, provides authenticated
  downloads, and coordinates remote management operations. This package
@@ -90,22 +90,22 @@ Description: IBus speech dictation engine using sherpa-onnx
 
 Package: libggml-dev
 Source: ggml
-Version: 1.3.0-3~exp1
+Version: 1.4.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 258
-Depends: libggml1 (= 1.3.0-3~exp1)
+Depends: libggml1 (= 1.4.0-1)
 Breaks: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Replaces: libggml, libggml-blas, libggml-cpu, libggml-hip, libggml-vulkan
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libdevel
-Filename: pool/main/g/ggml/libggml-dev_1.3.0-3~exp1_amd64.deb
-Size: 50248
-SHA256: d6a102ad6da0a373295f6d79a2a6ae24559fab46eb4e6a8ab97b007109691c6c
-SHA1: bb69fe8346d1239f8371ca107cacaa40cb9f0ad5
-MD5sum: ac907696232d71a6ba374ee6cba39e11
+Filename: pool/main/g/ggml/libggml-dev_1.4.0-1_amd64.deb
+Size: 50216
+SHA256: 878c8cd1fd20f2c837de11a1da4153210d34faaf8d709af562bc36efd9e06a42
+SHA1: 6ea88281de99815d71397dcf4aaaa26b11d91095
+MD5sum: 3ec7b4b92ae3b812902b6b14a63810e2
 Description: Tensor library for machine learning - development files
  ggml is a tensor library for machine learning with the following features:
  .
@@ -124,10 +124,10 @@ Description: Tensor library for machine learning - development files
 
 Package: libggml1
 Source: ggml
-Version: 1.3.0-3~exp1
+Version: 1.4.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 17496
+Installed-Size: 17804
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libgomp1 (>= 6), libstdc++6 (>= 11)
 Suggests: libggml1-backend-blas, libggml1-backend-cuda, libggml1-backend-hip, libggml1-backend-rpc, libggml1-backend-vulkan
 Breaks: libggml, libggml1-backend-cpu
@@ -136,11 +136,11 @@ Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1_1.3.0-3~exp1_amd64.deb
-Size: 1961764
-SHA256: 75b8c7ac198d7d167d8956cc69f33e8d42aa61a2e63c58325011d862682f4eb3
-SHA1: 26ff34d527d725705f6b6dc24d0cde4783fe0e1f
-MD5sum: 42451da4c7f2187501a43886b2aebd70
+Filename: pool/main/g/ggml/libggml1_1.4.0-1_amd64.deb
+Size: 2054768
+SHA256: 0c07535551c9fd1efd76a7be9db6b475d6f3c79815c38ded4d702074feac98e5
+SHA1: 4bc233a6d5e2a3f972bc6970bae1b2a4dfb79394
+MD5sum: dd4e2cfac74bd1e33341941baa325bfd
 Description: Tensor library for machine learning - libraries
  ggml is a tensor library for machine learning with the following features:
  .
@@ -159,22 +159,22 @@ Description: Tensor library for machine learning - libraries
 
 Package: libggml1-backend-blas
 Source: ggml
-Version: 1.3.0-3~exp1
+Version: 1.4.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 70
-Depends: libggml1 (= 1.3.0-3~exp1), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Depends: libggml1 (= 1.4.0-1), libblas3 | libblas.so.3, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.3.0-3~exp1)
+Provides: libggml1-backend (= 1.4.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-blas_1.3.0-3~exp1_amd64.deb
-Size: 24788
-SHA256: 14f874bf10e006e64217384db11ce6fb81715eec59898ff4e80b46df2b519d6a
-SHA1: 410b226cd852b824a2d2f357ac31efd32204ed42
-MD5sum: d74ab600c0e397da8e2fd602ddc48f30
+Filename: pool/main/g/ggml/libggml1-backend-blas_1.4.0-1_amd64.deb
+Size: 24868
+SHA256: 55c42a615bf0641b96f5bb822d9c9f9c55e429db0f9298f31604bdc919980f8a
+SHA1: e291e1a57dd10591dfb762559eca9ddb837b293d
+MD5sum: cb285f2199c093f756db0758049f8329
 Description: Tensor library for machine learning - BLAS backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -193,22 +193,22 @@ Description: Tensor library for machine learning - BLAS backend
 
 Package: libggml1-backend-rpc
 Source: ggml
-Version: 1.3.0-3~exp1
+Version: 1.4.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
 Installed-Size: 298
-Depends: libggml1 (= 1.3.0-3~exp1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Depends: libggml1 (= 1.4.0-1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
 Recommends: libopenblas0 | libblis4 | libmkl-rt | libblas3
-Provides: libggml1-backend (= 1.3.0-3~exp1)
+Provides: libggml1-backend (= 1.4.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-rpc_1.3.0-3~exp1_amd64.deb
-Size: 97696
-SHA256: 36bb7b1b9eb3654c5645f67ea1aa95e463b2fa6729e6361f93a93bafb653e89d
-SHA1: 2c09470bb857f865b786521ca8215a7cb3035050
-MD5sum: bd83ac784823e98c6b2ee912e8cc97d7
+Filename: pool/main/g/ggml/libggml1-backend-rpc_1.4.0-1_amd64.deb
+Size: 97620
+SHA256: 54b8305859c89332f8c0f9f77769f38ff592a0125d561b4ba1b573a1046c8b07
+SHA1: a61dfa5bb066f5e954563b9f8a4f772012cb0ad4
+MD5sum: 7206ff8bf34bd5a45ec049080463dd44
 Description: Tensor library for machine learning - RPC backend
  ggml is a tensor library for machine learning with the following features:
  .
@@ -227,22 +227,22 @@ Description: Tensor library for machine learning - RPC backend
 
 Package: libggml1-backend-vulkan
 Source: ggml
-Version: 1.3.0-3~exp1
+Version: 1.4.0-1
 Architecture: amd64
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 3478
-Depends: libggml1 (= 1.3.0-3~exp1), libshaderc1 (>= 2026.4), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
+Installed-Size: 4298
+Depends: libggml1 (= 1.4.0-1), libshaderc1 (>= 2026.4), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libvulkan1 (>= 1.2.131.2)
 Suggests: mesa-vulkan-drivers, nvidia-vulkan-icd
-Provides: libggml1-backend (= 1.3.0-3~exp1)
+Provides: libggml1-backend (= 1.4.0-1)
 Multi-Arch: same
 Homepage: https://github.com/ggml-org/ggml
 Priority: optional
 Section: libs
-Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.3.0-3~exp1_amd64.deb
-Size: 711208
-SHA256: bb61f2e031417c6173d0b75f511414f1c855dea696961ff1c695c7f7aa04d622
-SHA1: 0edeeed972e307bc90afd8a390e33a364f5bf2a7
-MD5sum: 6edaea5024b2abeb6081ea36d5d92549
+Filename: pool/main/g/ggml/libggml1-backend-vulkan_1.4.0-1_amd64.deb
+Size: 843080
+SHA256: beba18883cc31ece564728b86bced74c1aa40c9c551245c80648e0cf8f3f087b
+SHA1: ca77fe68f7f238d6dd1ce80856faaab4be170391
+MD5sum: f364fe6e81d7eb84917f7488dfab3928
 Description: Tensor library for machine learning - Vulkan backend
  ggml is a tensor library for machine learning with the following features:
  .
